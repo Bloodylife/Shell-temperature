@@ -1,0 +1,2494 @@
+*******************************************
+***COMSOL 6.3.0.290 progress output file***
+*******************************************
+Sat Dec 05 08:48:29 BDT 2026
+COMSOL Multiphysics 6.3 (Build: 290) starting in batch mode
+Running: PROJECT_ROOT\tmp\comsol_run\JM23_cycle_fine_60s\FurnaceModel.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 426/426 480/481
+           Current Progress:   0 % - Rectangle
+Memory: 447/447 488/488
+           Current Progress:   6 % - Rectangle 2
+Memory: 450/450 490/490
+-          Current Progress:  13 % - Rectangle 3
+-          Current Progress:  19 % - Rectangle 4
+--         Current Progress:  25 % - Rectangle 5
+Memory: 450/450 491/491
+---        Current Progress:  31 % - Rectangle 6
+---        Current Progress:  38 % - Form Union
+---------  Current Progress:  90 % - Resolving domains and void regions
+Memory: 452/452 491/491
+---------- Current Progress: 100 % - Updating selections
+Number of vertex elements: 14
+Number of boundary elements: 680
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 815/815 858/858
+----       Current Progress:  47 % - Generating equations
+Memory: 827/830 865/868
+------     Current Progress:  60 % - Generating equations
+Memory: 844/845 868/870
+---        Current Progress:  39 % - Generating equations
+Memory: 846/850 870/874
+-----      Current Progress:  54 % - Generating equations
+Memory: 848/852 872/876
+-------    Current Progress:  72 % - Generating equations
+Memory: 847/852 871/876
+<---- Compile Equations: Time Dependent in Study/Solution 1 (sol1) -------------
+Started at Dec 5, 2026, 8:49:41 AM.
+Geometry shape function: Linear Lagrange
+Running on AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD.
+Using 1 socket with 2 cores in total on DarkSky.
+Available memory: 7.53 GB.
+           Current Progress:   0 % - Generating equations
+Memory: 851/853 875/877
+           Current Progress:   2 % - Compile Equations: Time Dependent
+Memory: 895/895 916/916
+Time: 6 s.
+Physical memory: 896 MB
+Virtual memory: 917 MB
+Ended at Dec 5, 2026, 8:49:47 AM.
+----- Compile Equations: Time Dependent in Study/Solution 1 (sol1) ------------>
+<---- Dependent Variables 1 in Study/Solution 1 (sol1) -------------------------
+Started at Dec 5, 2026, 8:49:47 AM.
+           Current Progress:   2 % - Dependent Variables 1
+Memory: 898/898 916/917
+Solution time: 0 s.
+Physical memory: 898 MB
+Virtual memory: 916 MB
+Ended at Dec 5, 2026, 8:49:47 AM.
+----- Dependent Variables 1 in Study/Solution 1 (sol1) ------------------------>
+<---- Time-Dependent Solver 1 in Study/Solution 1 (sol1) -----------------------
+Started at Dec 5, 2026, 8:49:47 AM.
+Time-dependent solver (BDF)
+Number of degrees of freedom solved for: 23976 (plus 886 internal DOFs).
+           Current Progress:   4 % - Time-Dependent Solver 1
+Memory: 869/898 901/917
+Nonsymmetric matrix found.
+Scales for dependent variables:
+Temperature (comp1.T): 1.5e+02
+Displacement Field (comp1.u): 0.0022
+Step        Time    Stepsize      Res  Jac  Sol Order Tfail NLfail   LinErr   LinRes
+           Current Progress:   4 % - Assembling sparsity pattern
+Memory: 895/898 933/937
+           Current Progress:   4 % - Matrix factorization
+Memory: 920/926 957/965
+           Current Progress:   4 % - Assembling matrices
+Memory: 955/956 995/998
+           Current Progress:   4 % - Solving linear system
+Memory: 961/966 1001/1007
+   0           0           - out    2    3    2                  0  5.1e-14  1.9e-16
+   1      3.5819      3.4566        4    4    4     1     0      0  5.2e-14  1.5e-15
+   2      7.0385      3.4566        6    5    6     1     0      0  1.4e-13  8.1e-16
+           Current Progress:   4 % - Matrix factorization
+Memory: 935/968 1004/1008
+           Current Progress:   4 % - Solving linear system
+Memory: 959/968 1001/1008
+   3      13.952      6.9132        8    6    8     2     0      0  1.9e-13  1.7e-15
+           Current Progress:   4 % - Matrix factorization
+Memory: 943/968 1004/1008
+   4      20.865      6.9132       10    7   10     1     0      0  3.8e-13  6.3e-16
+   5      27.778      6.9132       12    8   12     1     0      0  1.8e-13  6.1e-16
+   6      41.604      13.826       14    9   14     1     0      0    2e-13    1e-15
+           Current Progress:   4 % - Assembling matrices
+Memory: 959/968 1001/1008
+   7      50.802      9.1978       16   10   16     1     0      0  2.7e-13  7.5e-16
+           Current Progress:   4 % - Solving linear system
+Memory: 960/968 1001/1008
+   8          60      9.1978 out   18   11   18     1     0      0  3.3e-13  8.2e-16
+           Current Progress:   4 % - Matrix factorization
+           Current Progress:   4 % - Solving linear system
+   9      78.396      18.396       20   12   20     1     0      0  6.6e-13  1.4e-15
+  10      96.791      18.396       22   13   22     1     0      0  6.1e-13  1.3e-15
+           Current Progress:   4 % - Matrix factorization
+Memory: 956/968 1004/1008
+  11       108.4      11.604       24   14   24     1     0      0    1e-12  9.6e-16
+  12         120      11.604 out   26   15   26     1     0      0    1e-12  9.9e-16
+  13      143.21      23.209       28   16   28     1     0      0  2.7e-13  1.8e-15
+  14       161.6      18.396       30   17   30     1     0      0  7.9e-13  1.5e-15
+           Current Progress:   4 % - 
+Memory: 947/968 1001/1008
+  15         180      18.396 out   32   18   32     1     0      0  2.3e-13  1.4e-15
+           Current Progress:   5 % - 
+           Current Progress:   5 % - Solving linear system
+  16         210          30       34   19   34     1     0      0  6.9e-13  2.3e-15
+           Current Progress:   5 % - Matrix factorization
+Memory: 922/968 1004/1008
+  17         240          30 out   36   20   36     1     0      0  6.2e-13  2.3e-15
+           Current Progress:   5 % - Assembling matrices
+Memory: 947/968 1001/1008
+           Current Progress:   5 % - Solving linear system
+  18         270          30       38   21   38     1     0      0  4.7e-13  2.4e-15
+           Current Progress:   5 % - Matrix factorization
+Memory: 936/968 1004/1008
+  19         300          30 out   40   22   40     2     0      0  1.1e-12  1.7e-15
+           Current Progress:   5 % - Assembling matrices
+Memory: 947/968 1001/1008
+  20         360          60 out   42   23   42     2     0      0  1.4e-13  3.3e-15
+           Current Progress:   5 % - Matrix factorization
+Memory: 919/968 1004/1008
+  21         420          60 out   44   24   44     2     0      0  4.3e-13  2.8e-15
+           Current Progress:   5 % - Constraint handling
+Memory: 926/968 1001/1008
+  22         480          60 out   46   25   46     2     0      0  4.5e-13  2.8e-15
+           Current Progress:   5 % - Assembling matrices
+Memory: 927/968 1001/1008
+           Current Progress:   5 % - Solving linear system
+  23         540          60 out   48   26   48     2     0      0  3.9e-13  2.9e-15
+           Current Progress:   5 % - Matrix factorization
+Memory: 896/968 1001/1008
+  24         600          60 out   50   27   50     2     0      0    2e-13    3e-15
+           Current Progress:   5 % - Assembling matrices
+Memory: 927/968 1005/1008
+           Current Progress:   5 % - Solving linear system
+  25         660          60 out   52   28   52     2     0      0  9.7e-14    3e-15
+           Current Progress:   5 % - Matrix factorization
+Memory: 924/968 1008/1008
+  26         720          60 out   54   29   54     2     0      0  4.6e-13  3.1e-15
+  27         780          60 out   56   30   56     2     0      0  1.2e-13  3.1e-15
+           Current Progress:   5 % - Assembling matrices
+Memory: 928/968 1005/1008
+  28         840          60 out   58   31   58     2     0      0  3.6e-13  3.1e-15
+           Current Progress:   6 % - Assembling matrices
+  29         900          60 out   60   32   60     2     0      0  3.6e-13  3.3e-15
+  30         960          60 out   62   33   62     2     0      0    3e-13  3.2e-15
+           Current Progress:   6 % - 
+Memory: 930/968 1005/1008
+  31        1020          60 out   64   34   64     2     0      0  6.5e-13  3.1e-15
+           Current Progress:   6 % - Assembling matrices
+  32        1080          60 out   66   35   66     2     0      0  6.1e-13  3.3e-15
+  33        1140          60 out   68   36   68     2     0      0  2.2e-13  3.3e-15
+           Current Progress:   6 % - 
+Memory: 931/968 1005/1008
+           Current Progress:   6 % - Solving linear system
+  34        1200          60 out   70   37   70     2     0      0  5.6e-13  3.3e-15
+           Current Progress:   6 % - Matrix factorization
+Memory: 918/968 1012/1012
+  35        1260          60 out   72   38   72     2     0      0  6.1e-13  3.3e-15
+  36        1320          60 out   74   39   74     2     0      0  8.2e-13  3.4e-15
+  37        1380          60 out   76   40   76     2     0      0  4.2e-13  3.4e-15
+  38        1440          60 out   78   41   78     2     0      0    4e-13  3.3e-15
+  39        1500          60 out   80   42   80     2     0      0  3.5e-13  3.3e-15
+           Current Progress:   7 % - Matrix factorization
+Memory: 915/968 1012/1012
+  40        1560          60 out   82   43   82     2     0      0  1.3e-12  3.4e-15
+  41        1620          60 out   84   44   84     2     0      0  6.3e-13  3.5e-15
+           Current Progress:   7 % - Solving linear system
+Memory: 934/968 1009/1012
+  42        1680          60 out   86   45   86     2     0      0  6.2e-13  3.5e-15
+  43        1740          60 out   87   46   87     2     0      0  4.9e-13  3.4e-15
+           Current Progress:   7 % - Assembling matrices
+  44        1800          60 out   89   47   89     2     0      0  4.8e-13  3.3e-15
+           Current Progress:   7 % - Solving linear system
+Memory: 935/968 1009/1012
+  45        1860          60 out   90   48   90     2     0      0  5.5e-13  3.4e-15
+           Current Progress:   7 % - 
+Memory: 935/968 1013/1016
+  46        1920          60 out   91   49   91     2     0      0  1.9e-13  3.4e-15
+           Current Progress:   7 % - Assembling matrices
+Memory: 936/968 1013/1016
+  47        1980          60 out   92   50   92     2     0      0  1.6e-13  3.4e-15
+           Current Progress:   7 % - Matrix factorization
+Memory: 905/968 1013/1016
+  48        2040          60 out   93   51   93     2     0      0  4.9e-13  3.4e-15
+  49        2100          60 out   94   52   94     2     0      0  1.2e-12  3.5e-15
+           Current Progress:   7 % - Solving linear system
+Memory: 944/968 1019/1031
+  50        2160          60 out   95   53   95     2     0      0  4.3e-13  3.4e-15
+           Current Progress:   8 % - Solving linear system
+Memory: 945/968 1019/1031
+  51        2220          60 out   96   54   96     2     0      0  4.8e-13  3.4e-15
+  52        2280          60 out   97   55   97     2     0      0  1.1e-12  3.3e-15
+           Current Progress:   8 % - 
+  53        2340          60 out   98   56   98     2     0      0  4.6e-13  3.4e-15
+           Current Progress:   8 % - Constraint handling
+  54        2400          60 out   99   57   99     2     0      0  9.3e-13  3.4e-15
+           Current Progress:   8 % - Assembling matrices
+  55        2460          60 out  100   58  100     2     0      0  1.1e-12  3.4e-15
+           Current Progress:   8 % - Constraint handling
+  56        2520          60 out  101   59  101     2     0      0  3.5e-13  3.5e-15
+           Current Progress:   8 % - Assembling matrices
+  57        2580          60 out  102   60  102     2     0      0  9.9e-13  3.5e-15
+           Current Progress:   8 % - Solving linear system
+  58        2640          60 out  103   61  103     2     0      0  1.1e-12  3.4e-15
+  59        2700          60 out  104   62  104     2     0      0    1e-12  3.4e-15
+  60        2760          60 out  105   63  105     2     0      0  1.5e-12  3.4e-15
+           Current Progress:   8 % - Assembling matrices
+  61        2820          60 out  106   64  106     2     0      0    6e-13  3.4e-15
+           Current Progress:   9 % - Assembling matrices
+  62        2880          60 out  107   65  107     2     0      0  3.4e-13  3.3e-15
+           Current Progress:   9 % - Matrix factorization
+Memory: 914/968 1018/1031
+  63        2940          60 out  108   66  108     2     0      0  3.2e-13  3.3e-15
+  64        3000          60 out  109   67  109     2     0      0    6e-13  3.4e-15
+  65        3060          60 out  110   68  110     2     0      0  1.1e-12  3.4e-15
+  66        3120          60 out  111   69  111     2     0      0  5.6e-13  3.3e-15
+  67        3180          60 out  112   70  112     2     0      0  4.8e-13  3.2e-15
+  68        3240          60 out  113   71  113     2     0      0  2.2e-13  3.2e-15
+  69        3300          60 out  114   72  114     2     0      0  9.2e-13  3.2e-15
+  70        3360          60 out  115   73  115     2     0      0  6.7e-13  3.3e-15
+           Current Progress:   9 % - Solving linear system
+Memory: 945/968 1019/1031
+  71        3420          60 out  116   74  116     2     0      0  4.2e-13  3.2e-15
+  72        3480          60 out  117   75  117     2     0      0  1.3e-12  3.1e-15
+-          Current Progress:  10 % - Assembling matrices
+  73        3540          60 out  118   76  118     2     0      0    8e-13  3.3e-15
+-          Current Progress:  10 % - Matrix factorization
+Memory: 911/968 978/1031
+  74        3600          60 out  119   77  119     2     0      0  9.7e-13  3.3e-15
+-          Current Progress:  10 % - Solving linear system
+Memory: 945/968 1019/1031
+  75        3660          60 out  120   78  120     2     0      0  7.7e-13  3.3e-15
+  76        3720          60 out  121   79  121     2     0      0  6.7e-13  3.2e-15
+-          Current Progress:  10 % - Assembling matrices
+  77        3780          60 out  122   80  122     2     0      0  8.8e-13  3.2e-15
+-          Current Progress:  10 % - Matrix factorization
+Memory: 920/968 1022/1031
+  78        3840          60 out  123   81  123     2     0      0  8.1e-13  3.2e-15
+  79        3900          60 out  124   82  124     2     0      0  1.7e-13  3.2e-15
+  80        3960          60 out  125   83  125     2     0      0  5.1e-13  3.2e-15
+-          Current Progress:  10 % - Assembling matrices
+Memory: 945/968 1019/1031
+  81        4020          60 out  126   84  126     2     0      0  2.1e-13  3.2e-15
+  82        4080          60 out  127   85  127     2     0      0  9.1e-13  3.1e-15
+-          Current Progress:  10 % - Matrix factorization
+Memory: 938/968 1019/1031
+  83        4140          60 out  128   86  128     2     0      0  4.6e-13  3.1e-15
+-          Current Progress:  11 % - Matrix factorization
+Memory: 914/968 1018/1031
+  84        4200          60 out  129   87  129     2     0      0  1.3e-12  3.2e-15
+  85        4260          60 out  130   88  130     2     0      0  4.9e-13  3.1e-15
+  86        4320          60 out  131   89  131     2     0      0    2e-13  3.1e-15
+  87        4380          60 out  132   90  132     2     0      0    1e-12    3e-15
+  88        4440          60 out  133   91  133     2     0      0  5.7e-13  3.1e-15
+  89        4500          60 out  134   92  134     2     0      0  1.9e-13  2.2e-15
+-          Current Progress:  11 % - Solving linear system
+Memory: 945/968 1019/1031
+  90        4560          60 out  136   93  136     2     0      0  9.5e-14  1.3e-15
+-          Current Progress:  11 % - Matrix factorization
+Memory: 936/968 1022/1031
+  91        4620          60 out  138   94  138     2     0      0  4.4e-14  7.8e-16
+  92        4680          60 out  139   95  139     2     0      0  1.4e-13  3.7e-16
+  93        4740          60 out  140   96  140     2     0      0  2.7e-13  3.9e-16
+  94        4800          60 out  141   97  141     2     0      0    2e-13  1.5e-16
+-          Current Progress:  12 % - Assembling matrices
+Memory: 945/968 1019/1031
+  95        4860          60 out  142   98  142     2     0      0  1.6e-14  2.6e-16
+-          Current Progress:  12 % - 
+  96        4920          60 out  143   99  143     2     0      0  7.7e-14  1.5e-16
+-          Current Progress:  12 % - Assembling matrices
+  97        4980          60 out  144  100  144     2     0      0  1.6e-14  1.9e-16
+  98        5040          60 out  145  101  145     2     0      0  1.6e-13  3.2e-16
+-          Current Progress:  12 % - 
+-          Current Progress:  12 % - Matrix factorization
+Memory: 946/968 1022/1031
+  99        5100          60 out  146  102  146     2     0      0  4.7e-15  1.4e-16
+ 100        5160          60 out  147  103  147     2     0      0  2.8e-15  1.8e-16
+-          Current Progress:  12 % - Constraint handling
+Memory: 947/968 1021/1031
+ 101        5220          60 out  148  104  148     2     0      0  2.4e-14  1.6e-16
+ 102        5280          60 out  149  105  149     2     0      0  3.8e-15  2.1e-16
+-          Current Progress:  12 % - Assembling matrices
+-          Current Progress:  12 % - Solving linear system
+ 103        5340          60 out  150  106  150     2     0      0  1.5e-15  1.6e-16
+-          Current Progress:  12 % - Matrix factorization
+Memory: 942/968 1023/1031
+ 104        5400          60 out  151  107  151     2     0      0  5.9e-15  1.9e-16
+ 105        5460          60 out  152  108  152     2     0      0  9.2e-15  3.6e-16
+-          Current Progress:  13 % - Assembling matrices
+Memory: 947/968 1021/1031
+ 106        5520          60 out  153  109  153     2     0      0  1.6e-14  1.8e-16
+-          Current Progress:  13 % - Solving linear system
+ 107        5580          60 out  154  110  154     2     0      0  1.7e-14  1.9e-16
+-          Current Progress:  13 % - Matrix factorization
+Memory: 916/968 1020/1031
+ 108        5640          60 out  155  111  155     2     0      0  4.2e-15  1.8e-16
+-          Current Progress:  13 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  13 % - Solving linear system
+ 109        5700          60 out  156  112  156     2     0      0  1.4e-14  1.8e-16
+-          Current Progress:  13 % - Matrix factorization
+Memory: 926/968 1023/1031
+ 110        5760          60 out  157  113  157     2     0      0  7.3e-15  1.7e-16
+-          Current Progress:  13 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  13 % - Solving linear system
+ 111        5820          60 out  158  114  158     2     0      0  2.7e-14  1.7e-16
+-          Current Progress:  13 % - Matrix factorization
+Memory: 932/968 1023/1031
+ 112        5880          60 out  159  115  159     2     0      0  9.6e-14  2.2e-16
+-          Current Progress:  13 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  13 % - Solving linear system
+ 113        5940          60 out  160  116  160     2     0      0  1.7e-14  1.5e-16
+-          Current Progress:  13 % - Matrix factorization
+Memory: 931/968 1023/1031
+ 114        6000          60 out  161  117  161     2     0      0  3.9e-14    2e-16
+-          Current Progress:  13 % - Constraint handling
+Memory: 947/968 1021/1031
+ 115        6060          60 out  162  118  162     2     0      0  6.3e-15  1.9e-16
+-          Current Progress:  13 % - Assembling matrices
+-          Current Progress:  13 % - Solving linear system
+ 116        6120          60 out  163  119  163     2     0      0  7.7e-14  1.6e-16
+-          Current Progress:  14 % - Matrix factorization
+Memory: 931/968 1023/1031
+ 117        6180          60 out  164  120  164     2     0      0    1e-13  1.6e-16
+ 118        6240          60 out  165  121  165     2     0      0  1.6e-14  1.7e-16
+-          Current Progress:  14 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  14 % - Matrix factorization
+ 119        6300          60 out  166  122  166     2     0      0  4.6e-14  1.9e-16
+ 120        6360          60 out  167  123  167     2     0      0  1.8e-14  1.8e-16
+-          Current Progress:  14 % - Assembling matrices
+-          Current Progress:  14 % - Solving linear system
+ 121        6420          60 out  168  124  168     2     0      0  2.8e-14  2.2e-16
+-          Current Progress:  14 % - Matrix factorization
+Memory: 947/968 1023/1031
+ 122        6480          60 out  169  125  169     2     0      0  6.3e-15  1.3e-16
+ 123        6540          60 out  170  126  170     2     0      0  1.8e-14  1.6e-16
+-          Current Progress:  14 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  14 % - Solving linear system
+ 124        6600          60 out  171  127  171     2     0      0  2.1e-13  3.2e-16
+-          Current Progress:  14 % - Matrix factorization
+Memory: 940/968 1023/1031
+ 125        6660          60 out  172  128  172     2     0      0  2.3e-14  1.6e-16
+ 126        6720          60 out  173  129  173     2     0      0  6.1e-14  1.9e-16
+-          Current Progress:  15 % - Constraint handling
+Memory: 947/968 1021/1031
+ 127        6780          60 out  174  130  174     2     0      0  2.7e-14  1.6e-16
+-          Current Progress:  15 % - Assembling matrices
+-          Current Progress:  15 % - Solving linear system
+ 128        6840          60 out  175  131  175     2     0      0  2.1e-14  1.9e-16
+-          Current Progress:  15 % - Matrix factorization
+Memory: 929/968 1023/1031
+ 129        6900          60 out  176  132  176     2     0      0    1e-13    3e-16
+ 130        6960          60 out  177  133  177     2     0      0  5.2e-13  2.2e-16
+-          Current Progress:  15 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  15 % - Matrix factorization
+Memory: 929/968 1023/1031
+ 131        7020          60 out  178  134  178     2     0      0  5.9e-14  3.5e-16
+ 132        7080          60 out  179  135  179     2     0      0  1.4e-13  1.8e-16
+-          Current Progress:  15 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  15 % - Matrix factorization
+Memory: 943/968 1023/1031
+ 133        7140          60 out  180  136  180     2     0      0    9e-14  2.9e-16
+ 134        7200          60 out  181  137  181     2     0      0  8.3e-14  1.6e-16
+-          Current Progress:  15 % - Assembling matrices
+Memory: 947/968 1021/1031
+ 135        7260          60 out  182  138  182     2     0      0  5.1e-14  1.7e-16
+-          Current Progress:  15 % - Matrix factorization
+Memory: 945/968 1023/1031
+ 136        7320          60 out  183  139  183     2     0      0  2.8e-13    3e-16
+ 137        7380          60 out  184  140  184     2     0      0  5.1e-14  1.9e-16
+-          Current Progress:  16 % - Matrix factorization
+Memory: 947/968 1021/1031
+-          Current Progress:  16 % - Solving linear system
+ 138        7440          60 out  185  141  185     2     0      0  6.2e-14  2.4e-16
+-          Current Progress:  16 % - Matrix factorization
+Memory: 931/968 1023/1031
+ 139        7500          60 out  186  142  186     2     0      0  1.2e-13  1.7e-16
+ 140        7560          60 out  187  143  187     2     0      0  4.1e-14  1.5e-16
+-          Current Progress:  16 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  16 % - Solving linear system
+ 141        7620          60 out  188  144  188     2     0      0  3.7e-14  2.8e-16
+-          Current Progress:  16 % - 
+-          Current Progress:  16 % - Matrix factorization
+Memory: 930/968 1023/1031
+ 142        7680          60 out  189  145  189     2     0      0  4.6e-14    2e-16
+ 143        7740          60 out  190  146  190     2     0      0    1e-13  1.6e-16
+-          Current Progress:  16 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  16 % - Solving linear system
+ 144        7800          60 out  191  147  191     2     0      0    5e-14  1.7e-16
+-          Current Progress:  16 % - Matrix factorization
+Memory: 948/968 1023/1031
+ 145        7860          60 out  192  148  192     2     0      0  3.7e-14  1.9e-16
+ 146        7920          60 out  193  149  193     2     0      0  1.6e-13  1.9e-16
+ 147        7980          60 out  194  150  194     2     0      0  4.4e-14  1.5e-16
+-          Current Progress:  16 % - Assembling matrices
+Memory: 947/968 1021/1031
+-          Current Progress:  16 % - Solving linear system
+ 148        8040          60 out  195  151  195     2     0      0  2.9e-14  1.5e-16
+-          Current Progress:  17 % - Matrix factorization
+Memory: 928/968 998/1031
+ 149        8100          60 out  196  152  196     2     0      0  3.9e-14  1.8e-16
+-          Current Progress:  17 % - Assembling matrices
+Memory: 949/968 1023/1031
+ 150        8160          60 out  197  153  197     2     0      0  3.5e-14  2.2e-16
+-          Current Progress:  17 % - 
+Memory: 947/968 1020/1031
+-          Current Progress:  17 % - Solving linear system
+Memory: 946/968 1020/1031
+ 151        8220          60 out  198  154  198     2     0      0  1.7e-14  1.4e-16
+-          Current Progress:  17 % - Matrix factorization
+Memory: 935/968 1023/1031
+ 152        8280          60 out  199  155  199     2     0      0  3.5e-14  1.6e-16
+ 153        8340          60 out  200  156  200     2     0      0  6.3e-14  1.8e-16
+-          Current Progress:  17 % - Constraint handling
+Memory: 947/968 1020/1031
+-          Current Progress:  17 % - Solving linear system
+Memory: 946/968 1020/1031
+ 154        8400          60 out  201  157  201     2     0      0  2.6e-14  1.8e-16
+-          Current Progress:  17 % - Matrix factorization
+Memory: 930/968 1023/1031
+ 155        8460          60 out  202  158  202     2     0      0  5.5e-14  2.5e-16
+-          Current Progress:  17 % - Assembling matrices
+Memory: 946/968 1020/1031
+ 156        8520          60 out  203  159  203     2     0      0  2.3e-14  1.6e-16
+ 157        8580          60 out  204  160  204     2     0      0    1e-14  1.6e-16
+-          Current Progress:  17 % - Solving linear system
+Memory: 947/968 1020/1031
+ 158        8640          60 out  205  161  205     2     0      0  2.5e-14    2e-16
+ 159        8700          60 out  206  162  206     2     0      0  1.7e-14  1.6e-16
+-          Current Progress:  18 % - Assembling matrices
+ 160        8760          60 out  207  163  207     2     0      0    3e-14  2.8e-16
+ 161        8820          60 out  208  164  208     2     0      0  5.9e-14  1.6e-16
+ 162        8880          60 out  209  165  209     2     0      0  1.9e-14  1.8e-16
+ 163        8940          60 out  210  166  210     2     0      0  1.6e-13  1.8e-16
+-          Current Progress:  18 % - Constraint handling
+Memory: 946/968 1020/1031
+ 164        9000          60 out  211  167  211     2     0      0  5.3e-15  1.8e-16
+ 165        9060          60 out  212  168  212     2     0      0  1.9e-14  2.4e-16
+-          Current Progress:  18 % - Matrix factorization
+ 166        9120          60 out  213  169  213     2     0      0  3.8e-14  1.6e-16
+ 167        9180          60 out  214  170  214     2     0      0  1.6e-14  1.7e-16
+-          Current Progress:  18 % - Assembling matrices
+ 168        9240          60 out  215  171  215     2     0      0  2.5e-14  2.1e-16
+-          Current Progress:  18 % - Constraint handling
+Memory: 947/968 1020/1031
+ 169        9300          60 out  216  172  216     2     0      0  4.8e-14  2.1e-16
+-          Current Progress:  18 % - 
+ 170        9360          60 out  217  173  217     2     0      0  1.4e-13  2.5e-16
+-          Current Progress:  19 % - Assembling matrices
+ 171        9420          60 out  218  174  218     2     0      0  1.5e-13  2.7e-16
+-          Current Progress:  19 % - Matrix factorization
+ 172        9480          60 out  219  175  219     2     0      0  1.8e-14  2.6e-16
+ 173        9540          60 out  220  176  220     2     0      0  2.1e-14  2.1e-16
+ 174        9600          60 out  221  177  221     2     0      0  1.3e-13  1.7e-16
+-          Current Progress:  19 % - Solving linear system
+ 175        9660          60 out  222  178  222     2     0      0  1.3e-13  1.7e-16
+ 176        9720          60 out  223  179  223     2     0      0  1.6e-14  1.7e-16
+-          Current Progress:  19 % - Assembling matrices
+Memory: 946/968 1020/1031
+ 177        9780          60 out  224  180  224     2     0      0  1.2e-13  1.8e-16
+-          Current Progress:  19 % - Matrix factorization
+Memory: 913/968 979/1031
+ 178        9840          60 out  225  181  225     2     0      0  1.3e-13  1.7e-16
+ 179        9900          60 out  226  182  226     2     0      0  9.9e-15  1.5e-16
+ 180        9960          60 out  227  183  227     2     0      0  1.4e-13  2.4e-16
+-          Current Progress:  19 % - Assembling matrices
+Memory: 946/968 1020/1031
+ 181       10020          60 out  228  184  228     2     0      0  4.8e-14  1.6e-16
+--         Current Progress:  20 % - Constraint handling
+Memory: 947/968 1020/1031
+ 182       10080          60 out  229  185  229     2     0      0  5.2e-14  1.8e-16
+--         Current Progress:  20 % - Matrix factorization
+Memory: 944/968 1023/1031
+ 183       10140          60 out  230  186  230     2     0      0  5.4e-14  2.2e-16
+ 184       10200          60 out  231  187  231     2     0      0  5.9e-15  1.8e-16
+ 185       10260          60 out  232  188  232     2     0      0    7e-15  2.5e-16
+ 186       10320          60 out  233  189  233     2     0      0    8e-15  1.9e-16
+--         Current Progress:  20 % - Solving linear system
+Memory: 947/968 1020/1031
+ 187       10380          60 out  234  190  234     2     0      0  2.8e-15  1.7e-16
+ 188       10440          60 out  235  191  235     2     0      0  1.4e-14  2.6e-16
+ 189       10500          60 out  236  192  236     2     0      0  3.2e-15  1.5e-16
+--         Current Progress:  20 % - Assembling matrices
+ 190       10560          60 out  237  193  237     2     0      0  6.3e-15  1.7e-16
+--         Current Progress:  20 % - Matrix factorization
+Memory: 915/968 1019/1031
+ 191       10620          60 out  238  194  238     2     0      0  1.4e-14  2.6e-16
+ 192       10680          60 out  239  195  239     2     0      0  2.1e-15  1.6e-16
+ 193       10740          60 out  240  196  240     2     0      0  8.5e-15  1.8e-16
+--         Current Progress:  21 % - Assembling matrices
+Memory: 947/968 1020/1031
+ 194       10800          60 out  241  197  241     2     0      0  1.2e-14  1.7e-16
+--         Current Progress:  21 % - 
+ 195       10860          60 out  242  198  242     2     0      0  7.3e-15  1.7e-16
+--         Current Progress:  21 % - Assembling matrices
+Memory: 946/968 1020/1031
+ 196       10920          60 out  243  199  243     2     0      0  1.7e-14  1.8e-16
+--         Current Progress:  21 % - Matrix factorization
+Memory: 921/968 1023/1031
+ 197       10980          60 out  244  200  244     2     0      0  4.8e-15  1.6e-16
+--         Current Progress:  21 % - Solving linear system
+Memory: 947/968 1020/1031
+ 198       11040          60 out  245  201  245     2     0      0  2.3e-14  1.6e-16
+--         Current Progress:  21 % - Matrix factorization
+Memory: 924/968 991/1031
+ 199       11100          60 out  246  202  246     2     0      0  1.4e-14  1.4e-16
+--         Current Progress:  21 % - Solving linear system
+Memory: 947/968 1021/1031
+ 200       11160          60 out  247  203  247     2     0      0  8.8e-16    2e-16
+--         Current Progress:  21 % - Matrix factorization
+Memory: 946/968 1023/1031
+ 201       11220          60 out  248  204  248     2     0      0  8.4e-14  2.1e-16
+ 202       11280          60 out  249  205  249     2     0      0  1.7e-14  1.5e-16
+--         Current Progress:  21 % - 
+Memory: 947/968 1021/1031
+ 203       11340          60 out  250  206  250     2     0      0  9.1e-15  1.9e-16
+--         Current Progress:  22 % - Assembling matrices
+--         Current Progress:  22 % - Solving linear system
+ 204       11400          60 out  251  207  251     2     0      0  2.5e-14  2.2e-16
+--         Current Progress:  22 % - Matrix factorization
+Memory: 944/968 1023/1031
+ 205       11460          60 out  252  208  252     2     0      0  2.9e-14  1.9e-16
+ 206       11520          60 out  253  209  253     2     0      0  8.3e-15  1.8e-16
+ 207       11580          60 out  254  210  254     2     0      0  2.8e-14  1.5e-16
+ 208       11640          60 out  255  211  255     2     0      0  1.4e-14  1.6e-16
+ 209       11700          60 out  256  212  256     2     0      0  1.8e-13  2.7e-16
+ 210       11760          60 out  257  213  257     2     0      0  5.1e-13  6.6e-16
+ 211       11820          60 out  258  214  258     2     0      0  1.4e-13  3.1e-16
+--         Current Progress:  22 % - 
+Memory: 947/968 1021/1031
+ 212       11880          60 out  259  215  259     2     0      0  3.2e-14  3.7e-16
+--         Current Progress:  22 % - Assembling matrices
+ 213       11940          60 out  260  216  260     2     0      0  3.5e-14  2.9e-16
+ 214       12000          60 out  261  217  261     2     0      0  8.2e-14  1.7e-16
+--         Current Progress:  23 % - Assembling matrices
+--         Current Progress:  23 % - Solving linear system
+ 215       12060          60 out  262  218  262     2     0      0  2.2e-13  2.1e-16
+--         Current Progress:  23 % - Matrix factorization
+Memory: 945/968 1023/1031
+ 216       12120          60 out  263  219  263     2     0      0  2.2e-13    2e-16
+ 217       12180          60 out  264  220  264     2     0      0  3.9e-15  1.7e-16
+ 218       12240          60 out  265  221  265     2     0      0  1.5e-13  2.7e-16
+ 219       12300          60 out  266  222  266     2     0      0  1.5e-13  1.6e-16
+--         Current Progress:  23 % - Constraint handling
+Memory: 947/968 1021/1031
+ 220       12360          60 out  267  223  267     2     0      0  9.2e-15  2.1e-16
+--         Current Progress:  23 % - Assembling matrices
+--         Current Progress:  23 % - Solving linear system
+ 221       12420          60 out  268  224  268     2     0      0  1.7e-13    2e-16
+ 222       12480          60 out  269  225  269     2     0      0  1.8e-14  1.7e-16
+--         Current Progress:  23 % - Matrix factorization
+Memory: 933/968 1023/1031
+ 223       12540          60 out  270  226  270     2     0      0  7.3e-15  2.2e-16
+ 224       12600          60 out  271  227  271     2     0      0    2e-14  1.6e-16
+ 225       12660          60 out  272  228  272     2     0      0  1.1e-13  1.7e-16
+--         Current Progress:  24 % - Assembling matrices
+Memory: 947/968 1021/1031
+--         Current Progress:  24 % - Solving linear system
+ 226       12720          60 out  273  229  273     2     0      0  1.9e-15  2.1e-16
+ 227       12780          60 out  274  230  274     2     0      0  7.5e-14    2e-16
+--         Current Progress:  24 % - Matrix factorization
+Memory: 934/968 1023/1031
+ 228       12840          60 out  275  231  275     2     0      0  3.7e-14  1.9e-16
+ 229       12900          60 out  276  232  276     2     0      0  8.3e-15  1.8e-16
+--         Current Progress:  24 % - Assembling matrices
+Memory: 947/968 1021/1031
+ 230       12960          60 out  277  233  277     2     0      0  1.3e-13  2.6e-16
+--         Current Progress:  24 % - Solving linear system
+ 231       13020          60 out  279  234  279     2     0      0  2.4e-14  2.3e-16
+--         Current Progress:  24 % - Matrix factorization
+Memory: 930/968 1023/1031
+ 232       13080          60 out  280  235  280     2     0      0  2.2e-14  2.5e-16
+--         Current Progress:  24 % - Constraint handling
+Memory: 947/968 1021/1031
+ 233       13140          60 out  281  236  281     2     0      0  1.2e-13  2.9e-16
+--         Current Progress:  24 % - Assembling matrices
+ 234       13200          60 out  282  237  282     2     0      0  1.4e-14  1.5e-16
+ 235       13260          60 out  283  238  283     2     0      0  1.1e-13  1.7e-16
+--         Current Progress:  25 % - Assembling matrices
+ 236       13320          60 out  284  239  284     2     0      0  1.9e-14  1.7e-16
+ 237       13380          60 out  285  240  285     2     0      0  1.4e-14  1.6e-16
+ 238       13440          60 out  286  241  286     2     0      0  1.1e-14  1.9e-16
+ 239       13500          60 out  287  242  287     2     0      0  1.4e-15  2.1e-16
+--         Current Progress:  25 % - Solving linear system
+ 240       13560          60 out  288  243  288     2     0      0  1.8e-14  1.7e-16
+ 241       13620          60 out  289  244  289     2     0      0  4.3e-15  1.5e-16
+--         Current Progress:  25 % - Matrix factorization
+Memory: 933/968 1023/1031
+ 242       13680          60 out  290  245  290     2     0      0  3.6e-15  2.4e-16
+ 243       13740          60 out  291  246  291     2     0      0  1.5e-15  1.9e-16
+--         Current Progress:  25 % - Assembling matrices
+Memory: 947/968 1021/1031
+ 244       13800          60 out  292  247  292     2     0      0  2.5e-15  1.8e-16
+--         Current Progress:  25 % - Solving linear system
+ 245       13860          60 out  293  248  293     2     0      0  1.3e-14  2.4e-16
+--         Current Progress:  25 % - Matrix factorization
+Memory: 932/968 1023/1031
+ 246       13920          60 out  294  249  294     2     0      0  9.5e-15  1.8e-16
+--         Current Progress:  26 % - Matrix factorization
+Memory: 916/968 1020/1031
+ 247       13980          60 out  295  250  295     2     0      0  4.8e-15  1.6e-16
+--         Current Progress:  26 % - Assembling matrices
+Memory: 947/968 1021/1031
+ 248       14040          60 out  296  251  296     2     0      0    2e-15  1.7e-16
+--         Current Progress:  26 % - Matrix factorization
+Memory: 929/968 998/1032
+--         Current Progress:  26 % - Assembling matrices
+Memory: 953/968 1026/1032
+--         Current Progress:  26 % - Solving linear system
+Memory: 949/968 1022/1032
+ 249       14078      37.777      300  253  300     2     1      0  2.1e-13  5.2e-16
+--         Current Progress:  26 % - Matrix factorization
+Memory: 915/968 981/1032
+--         Current Progress:  26 % - Solving linear system
+Memory: 949/968 1022/1032
+ 250       14100      22.223 out  302  254  302     2     1      0  1.5e-14  4.5e-16
+--         Current Progress:  26 % - Matrix factorization
+Memory: 931/968 1024/1032
+ 251       14122      22.223      304  255  304     2     1      0  6.4e-14  1.3e-15
+--         Current Progress:  26 % - Assembling matrices
+Memory: 949/968 1022/1032
+--         Current Progress:  26 % - Solving linear system
+ 252       14160      37.777 out  306  256  306     2     1      0  4.4e-13  1.2e-15
+--         Current Progress:  26 % - Matrix factorization
+Memory: 918/968 1021/1032
+ 253       14190          30      308  257  308     2     1      0  9.1e-14  1.4e-15
+--         Current Progress:  26 % - Assembling matrices
+Memory: 949/968 1022/1032
+--         Current Progress:  26 % - Solving linear system
+ 254       14220          30 out  310  258  310     2     1      0  3.1e-13  1.6e-15
+ 255       14280          60 out  312  259  312     2     1      0  2.8e-13  2.4e-15
+--         Current Progress:  26 % - Matrix factorization
+Memory: 932/968 1024/1032
+ 256       14340          60 out  314  260  314     2     1      0    2e-13  1.4e-15
+--         Current Progress:  26 % - 
+Memory: 949/968 1022/1032
+--         Current Progress:  26 % - Solving linear system
+ 257       14400          60 out  316  261  316     2     1      0  4.6e-13  3.2e-15
+--         Current Progress:  26 % - Matrix factorization
+Memory: 946/968 1024/1032
+ 258       14460          60 out  318  262  318     2     1      0  3.5e-13  2.1e-15
+ 259       14520          60 out  320  263  320     2     1      0  3.4e-13  1.2e-15
+--         Current Progress:  26 % - Assembling matrices
+Memory: 949/968 1022/1032
+ 260       14580          60 out  322  264  322     2     1      0  1.5e-13  1.4e-15
+--         Current Progress:  27 % - Solving linear system
+--         Current Progress:  27 % - Matrix factorization
+Memory: 932/968 1025/1032
+ 261       14640          60 out  324  265  324     2     1      0  3.8e-13  1.5e-15
+--         Current Progress:  27 % - Assembling matrices
+Memory: 949/968 1022/1032
+--         Current Progress:  27 % - Solving linear system
+ 262       14700          60 out  326  266  326     2     1      0  4.3e-13  7.3e-16
+--         Current Progress:  27 % - Matrix factorization
+Memory: 929/968 1025/1032
+ 263       14760          60 out  328  267  328     2     1      0  2.8e-13  1.5e-15
+--         Current Progress:  27 % - 
+Memory: 949/968 1022/1032
+--         Current Progress:  27 % - Solving linear system
+ 264       14820          60 out  330  268  330     2     1      0  2.2e-13  9.4e-16
+--         Current Progress:  27 % - Matrix factorization
+Memory: 942/968 1025/1032
+ 265       14880          60 out  332  269  332     2     1      0  3.9e-13  6.1e-16
+--         Current Progress:  27 % - Constraint handling
+Memory: 949/968 1022/1032
+ 266       14940          60 out  334  270  334     2     1      0  2.1e-13  7.4e-16
+--         Current Progress:  27 % - Assembling matrices
+--         Current Progress:  27 % - Matrix factorization
+Memory: 949/968 1025/1032
+ 267       15000          60 out  336  271  336     2     1      0  1.9e-13  5.4e-16
+ 268       15060          60 out  338  272  338     2     1      0  7.3e-13  6.5e-16
+--         Current Progress:  27 % - 
+Memory: 949/968 1022/1032
+--         Current Progress:  27 % - Matrix factorization
+Memory: 943/968 1025/1032
+ 269       15120          60 out  340  273  340     2     1      0  3.2e-13  3.8e-16
+ 270       15180          60 out  341  274  341     2     1      0  1.2e-13  5.3e-16
+--         Current Progress:  27 % - 
+Memory: 949/968 1022/1032
+--         Current Progress:  27 % - Matrix factorization
+Memory: 945/968 1025/1032
+ 271       15240          60 out  343  275  343     2     1      0  2.3e-13  5.3e-16
+--         Current Progress:  28 % - Matrix factorization
+Memory: 930/968 1025/1032
+ 272       15300          60 out  344  276  344     2     1      0  5.4e-13  3.4e-16
+ 273       15360          60 out  345  277  345     2     1      0  2.8e-13    5e-16
+ 274       15420          60 out  346  278  346     2     1      0  1.8e-13  4.4e-16
+--         Current Progress:  28 % - 
+Memory: 949/968 1022/1032
+ 275       15480          60 out  347  279  347     2     1      0  3.7e-13  2.8e-16
+--         Current Progress:  28 % - Assembling matrices
+ 276       15540          60 out  348  280  348     2     1      0  4.1e-13  3.7e-16
+--         Current Progress:  28 % - Solving linear system
+ 277       15600          60 out  349  281  349     2     1      0  7.9e-13  4.7e-16
+ 278       15660          60 out  350  282  350     2     1      0  3.2e-13  2.3e-16
+ 279       15720          60 out  351  283  351     2     1      0  8.3e-13  4.1e-16
+ 280       15780          60 out  352  284  352     2     1      0  2.1e-13  2.6e-16
+--         Current Progress:  28 % - Assembling matrices
+--         Current Progress:  28 % - Solving linear system
+Memory: 949/968 1025/1032
+ 281       15840          60 out  353  285  353     2     1      0  2.3e-13  2.1e-16
+--         Current Progress:  28 % - Matrix factorization
+Memory: 915/968 981/1032
+ 282       15900          60 out  354  286  354     2     1      0  2.9e-13  2.8e-16
+--         Current Progress:  29 % - Matrix factorization
+Memory: 935/968 1025/1032
+ 283       15960          60 out  355  287  355     2     1      0  4.6e-13  3.4e-16
+ 284       16020          60 out  356  288  356     2     1      0  6.8e-14  2.1e-16
+--         Current Progress:  29 % - 
+Memory: 949/968 1022/1032
+ 285       16080          60 out  357  289  357     2     1      0  6.7e-13  3.8e-16
+--         Current Progress:  29 % - Matrix factorization
+Memory: 926/968 1025/1032
+ 286       16140          60 out  358  290  358     2     1      0  8.2e-14  2.9e-16
+ 287       16200          60 out  359  291  359     2     1      0  4.4e-13  1.9e-16
+ 288       16260          60 out  360  292  360     2     1      0  1.7e-13  5.1e-16
+ 289       16320          60 out  361  293  361     2     1      0  3.4e-13    2e-16
+ 290       16380          60 out  362  294  362     2     1      0  3.8e-13  1.9e-16
+ 291       16440          60 out  363  295  363     2     1      0    3e-13  2.4e-16
+--         Current Progress:  29 % - Assembling matrices
+Memory: 949/968 1022/1032
+ 292       16500          60 out  364  296  364     2     1      0  4.3e-13  2.2e-16
+ 293       16560          60 out  365  297  365     2     1      0    2e-13  1.7e-16
+---        Current Progress:  30 % - Matrix factorization
+Memory: 934/968 1022/1032
+ 294       16620          60 out  366  298  366     2     1      0  4.4e-13  3.5e-16
+ 295       16680          60 out  367  299  367     2     1      0  4.2e-13  1.9e-16
+ 296       16740          60 out  368  300  368     2     1      0  3.4e-13    2e-16
+ 297       16800          60 out  369  301  369     2     1      0  3.3e-13  2.1e-16
+---        Current Progress:  30 % - Assembling matrices
+Memory: 949/968 1022/1032
+---        Current Progress:  30 % - Matrix factorization
+Memory: 924/968 991/1037
+ 298       16860          60 out  370  302  370     2     1      0  9.7e-14  1.8e-16
+---        Current Progress:  30 % - Assembling matrices
+Memory: 940/968 1014/1037
+ 299       16920          60 out  371  303  371     2     1      0  1.1e-13  1.9e-16
+---        Current Progress:  30 % - Matrix factorization
+Memory: 947/968 1020/1037
+ 300       16980          60 out  372  304  372     2     1      0  5.3e-13  2.8e-16
+ 301       17040          60 out  373  305  373     2     1      0  1.3e-13  1.7e-16
+ 302       17100          60 out  374  306  374     2     1      0  1.8e-13  2.1e-16
+ 303       17160          60 out  375  307  375     2     1      0  5.7e-13  2.5e-16
+ 304       17220          60 out  376  308  376     2     1      0  3.1e-13  2.1e-16
+---        Current Progress:  31 % - Assembling matrices
+ 305       17280          60 out  377  309  377     2     1      0  7.1e-14  2.5e-16
+ 306       17340          60 out  378  310  378     2     1      0  3.8e-13  2.3e-16
+---        Current Progress:  31 % - Constraint handling
+ 307       17400          60 out  379  311  379     2     1      0  1.5e-13  1.8e-16
+---        Current Progress:  31 % - Matrix factorization
+Memory: 929/968 1023/1037
+ 308       17460          60 out  380  312  380     2     1      0  8.5e-14  2.3e-16
+---        Current Progress:  31 % - Solving linear system
+Memory: 947/968 1020/1037
+ 309       17520          60 out  381  313  381     2     1      0  8.1e-14  2.4e-16
+ 310       17580          60 out  382  314  382     2     1      0  3.4e-14  1.6e-16
+---        Current Progress:  31 % - Assembling matrices
+---        Current Progress:  31 % - Solving linear system
+ 311       17640          60 out  383  315  383     2     1      0  7.6e-14  2.9e-16
+ 312       17700          60 out  384  316  384     2     1      0    6e-13  2.2e-16
+---        Current Progress:  31 % - 
+---        Current Progress:  31 % - Solving linear system
+ 313       17760          60 out  385  317  385     2     1      0  5.2e-14  1.5e-16
+ 314       17820          60 out  386  318  386     2     1      0  1.1e-13  2.4e-16
+---        Current Progress:  31 % - Assembling matrices
+ 315       17880          60 out  387  319  387     2     1      0    4e-13  2.8e-16
+---        Current Progress:  32 % - Matrix factorization
+Memory: 913/968 979/1037
+ 316       17940          60 out  388  320  388     2     1      0  2.3e-14  1.6e-16
+ 317       18000          60 out  389  321  389     2     1      0  4.3e-13  3.3e-16
+---        Current Progress:  32 % - Solving linear system
+Memory: 947/968 1020/1037
+ 318       18060          60 out  390  322  390     2     1      0  6.9e-14  1.8e-16
+ 319       18120          60 out  391  323  391     2     1      0  1.6e-13  1.5e-16
+---        Current Progress:  32 % - Assembling matrices
+ 320       18180          60 out  392  324  392     2     1      0  1.9e-13  3.2e-16
+---        Current Progress:  32 % - Matrix factorization
+Memory: 918/968 1023/1037
+ 321       18240          60 out  393  325  393     2     1      0  1.2e-13  2.1e-16
+---        Current Progress:  32 % - Solving linear system
+Memory: 947/968 1020/1037
+ 322       18300          60 out  394  326  394     2     1      0  2.8e-14  2.1e-16
+ 323       18360          60 out  395  327  395     2     1      0  3.2e-14  2.5e-16
+---        Current Progress:  32 % - Assembling matrices
+ 324       18420          60 out  396  328  396     2     1      0  3.5e-14  1.6e-16
+---        Current Progress:  32 % - Matrix factorization
+Memory: 940/968 1023/1037
+ 325       18480          60 out  397  329  397     2     1      0  4.3e-14  2.3e-16
+---        Current Progress:  32 % - Solving linear system
+Memory: 947/968 1020/1037
+ 326       18540          60 out  398  330  398     2     1      0  3.3e-14  2.5e-16
+ 327       18600          60 out  399  331  399     2     1      0  6.3e-14  1.4e-16
+---        Current Progress:  33 % - Constraint handling
+ 328       18660          60 out  400  332  400     2     1      0    4e-14  2.9e-16
+---        Current Progress:  33 % - Matrix factorization
+Memory: 916/968 1020/1037
+ 329       18720          60 out  401  333  401     2     1      0  1.5e-13  2.1e-16
+ 330       18780          60 out  402  334  402     2     1      0  3.1e-14  1.5e-16
+ 331       18840          60 out  403  335  403     2     1      0  1.7e-13  2.6e-16
+ 332       18900          60 out  404  336  404     2     1      0  3.9e-14  1.4e-16
+---        Current Progress:  33 % - 
+Memory: 947/968 1020/1037
+ 333       18960          60 out  405  337  405     2     1      0  6.6e-14  1.8e-16
+---        Current Progress:  33 % - Assembling matrices
+ 334       19020          60 out  406  338  406     2     1      0  1.3e-13    2e-16
+---        Current Progress:  33 % - Constraint handling
+ 335       19080          60 out  407  339  407     2     1      0  2.3e-14  1.6e-16
+---        Current Progress:  33 % - Matrix factorization
+Memory: 929/968 1023/1037
+ 336       19140          60 out  408  340  408     2     1      0  2.3e-14  2.2e-16
+ 337       19200          60 out  409  341  409     2     1      0  7.7e-14  2.5e-16
+ 338       19260          60 out  410  342  410     2     1      0  9.3e-15  1.7e-16
+---        Current Progress:  34 % - Assembling matrices
+Memory: 947/968 1020/1037
+ 339       19320          60 out  411  343  411     2     1      0  8.5e-14  2.6e-16
+ 340       19380          60 out  412  344  412     2     1      0  1.4e-14  1.8e-16
+---        Current Progress:  34 % - Matrix factorization
+Memory: 913/968 979/1037
+ 341       19440          60 out  413  345  413     2     1      0  3.3e-14  1.9e-16
+ 342       19500          60 out  414  346  414     2     1      0    7e-14  2.4e-16
+ 343       19560          60 out  415  347  415     2     1      0  7.6e-15  1.7e-16
+ 344       19620          60 out  416  348  416     2     1      0  9.8e-15  2.7e-16
+---        Current Progress:  34 % - Solving linear system
+Memory: 947/968 1020/1037
+ 345       19680          60 out  417  349  417     2     1      0  5.8e-14  1.8e-16
+ 346       19740          60 out  418  350  418     2     1      0  2.2e-14  1.6e-16
+---        Current Progress:  34 % - Assembling matrices
+ 347       19800          60 out  419  351  419     2     1      0  1.4e-14    2e-16
+---        Current Progress:  35 % - Assembling sparsity pattern
+Memory: 953/968 1026/1037
+---        Current Progress:  35 % - Matrix factorization
+Memory: 916/968 983/1037
+ 348       19860          60 out  420  352  420     2     1      0  7.5e-15  1.5e-16
+ 349       19920          60 out  421  353  421     2     1      0  1.3e-14  2.4e-16
+ 350       19980          60 out  422  354  422     2     1      0  1.2e-14  1.6e-16
+ 351       20040          60 out  423  355  423     2     1      0    3e-14  1.5e-16
+---        Current Progress:  35 % - Constraint handling
+Memory: 948/968 1021/1037
+ 352       20100          60 out  424  356  424     2     1      0  1.3e-14  2.2e-16
+---        Current Progress:  35 % - Matrix factorization
+Memory: 933/968 1024/1037
+ 353       20160          60 out  425  357  425     2     1      0  7.5e-15  1.7e-16
+---        Current Progress:  35 % - Solving linear system
+Memory: 948/968 1021/1037
+ 354       20220          60 out  426  358  426     2     1      0    1e-14  2.3e-16
+ 355       20280          60 out  427  359  427     2     1      0  9.4e-15  1.4e-16
+ 356       20340          60 out  428  360  428     2     1      0  4.3e-14  1.8e-16
+---        Current Progress:  35 % - Assembling matrices
+ 357       20400          60 out  429  361  429     2     1      0  1.3e-14  1.8e-16
+---        Current Progress:  35 % - Matrix factorization
+Memory: 926/968 1024/1037
+ 358       20460          60 out  430  362  430     2     1      0  2.4e-14  1.5e-16
+---        Current Progress:  36 % - Solving linear system
+Memory: 948/968 1021/1037
+ 359       20520          60 out  431  363  431     2     1      0  3.3e-14  2.3e-16
+ 360       20580          60 out  432  364  432     2     1      0  7.1e-15  1.6e-16
+---        Current Progress:  36 % - Matrix factorization
+ 361       20640          60 out  433  365  433     2     1      0  2.4e-14  1.9e-16
+ 362       20700          60 out  434  366  434     2     1      0  4.6e-15  1.5e-16
+ 363       20760          60 out  435  367  435     2     1      0    6e-14  1.9e-16
+ 364       20820          60 out  436  368  436     2     1      0  2.9e-15  1.5e-16
+---        Current Progress:  36 % - Solving linear system
+ 365       20880          60 out  437  369  437     2     1      0  4.5e-15  1.7e-16
+ 366       20940          60 out  438  370  438     2     1      0  5.2e-15  1.8e-16
+ 367       21000          60 out  439  371  439     2     1      0  2.2e-14  1.5e-16
+---        Current Progress:  36 % - Assembling matrices
+ 368       21060          60 out  440  372  440     2     1      0    4e-15  1.6e-16
+---        Current Progress:  36 % - Matrix factorization
+Memory: 937/968 1024/1037
+ 369       21120          60 out  441  373  441     2     1      0  1.1e-14  1.7e-16
+ 370       21180          60 out  442  374  442     2     1      0  1.2e-14  2.8e-16
+---        Current Progress:  37 % - Assembling matrices
+Memory: 948/968 1021/1037
+ 371       21240          60 out  443  375  443     2     1      0  1.5e-14  2.2e-16
+---        Current Progress:  37 % - Matrix factorization
+Memory: 917/968 1021/1037
+ 372       21300          60 out  445  376  445     2     1      0  5.2e-14  5.7e-16
+ 373       21330          30      447  377  447     2     1      0  1.4e-13  5.2e-16
+ 374       21360          30 out  449  378  449     2     1      0  2.7e-13  1.4e-15
+---        Current Progress:  37 % - Solving linear system
+Memory: 948/968 1021/1037
+ 375       21420          60 out  451  379  451     2     1      0    3e-13  1.8e-15
+ 376       21480          60 out  453  380  453     2     1      0    5e-13  2.5e-15
+ 377       21540          60 out  455  381  455     2     1      0  1.5e-13  3.3e-15
+---        Current Progress:  37 % - Assembling matrices
+ 378       21600          60 out  457  382  457     2     1      0  1.9e-13  3.2e-15
+ 379       21660          60 out  459  383  459     2     1      0  5.7e-13  3.4e-15
+---        Current Progress:  37 % - Matrix factorization
+Memory: 938/968 1021/1037
+ 380       21720          60 out  461  384  461     2     1      0  2.7e-13  3.2e-15
+ 381       21780          60 out  463  385  463     2     1      0  2.6e-13  3.2e-15
+---        Current Progress:  38 % - Solving linear system
+Memory: 948/968 1021/1037
+ 382       21840          60 out  465  386  465     2     1      0  1.8e-13    2e-15
+ 383       21900          60 out  467  387  467     2     1      0  3.1e-13  1.9e-15
+ 384       21960          60 out  469  388  469     2     1      0    6e-13  2.3e-15
+ 385       22020          60 out  470  389  470     2     1      0  7.4e-13  2.5e-15
+---        Current Progress:  38 % - 
+ 386       22080          60 out  471  390  471     2     1      0  9.2e-13  1.3e-15
+ 387       22140          60 out  472  391  472     2     1      0  2.5e-13  2.4e-15
+---        Current Progress:  38 % - Matrix factorization
+Memory: 908/968 980/1037
+ 388       22200          60 out  473  392  473     2     1      0  2.9e-13  3.1e-15
+ 389       22260          60 out  474  393  474     2     1      0  6.8e-13  1.6e-15
+---        Current Progress:  38 % - Solving linear system
+Memory: 942/968 1021/1037
+ 390       22320          60 out  475  394  475     2     1      0  1.6e-13  9.6e-16
+ 391       22380          60 out  476  395  476     2     1      0  5.6e-14  2.5e-15
+---        Current Progress:  38 % - Assembling matrices
+Memory: 930/968 1021/1037
+ 392       22440          60 out  477  396  477     2     1      0  2.1e-13  1.2e-15
+---        Current Progress:  39 % - Assembling matrices
+ 393       22500          60 out  478  397  478     2     1      0  3.2e-13    1e-15
+ 394       22560          60 out  479  398  479     2     1      0  4.8e-13  8.9e-16
+---        Current Progress:  39 % - Matrix factorization
+ 395       22620          60 out  480  399  480     2     1      0  3.4e-13  7.3e-16
+ 396       22680          60 out  481  400  481     2     1      0    2e-13  7.6e-16
+ 397       22740          60 out  482  401  482     2     1      0  8.6e-14  1.1e-15
+ 398       22800          60 out  483  402  483     2     1      0  5.1e-13  1.3e-15
+ 399       22860          60 out  484  403  484     2     1      0  6.7e-13  4.1e-16
+---        Current Progress:  39 % - Solving linear system
+Memory: 929/968 1021/1037
+ 400       22920          60 out  485  404  485     2     1      0  5.2e-13  7.2e-16
+ 401       22980          60 out  486  405  486     2     1      0  1.1e-13  1.1e-15
+---        Current Progress:  39 % - Assembling matrices
+ 402       23040          60 out  487  406  487     2     1      0  7.9e-13  7.2e-16
+---        Current Progress:  39 % - 
+ 403       23100          60 out  488  407  488     2     1      0  3.8e-13  4.4e-16
+----       Current Progress:  40 % - Matrix factorization
+ 404       23160          60 out  489  408  489     2     1      0  1.8e-13  5.7e-16
+ 405       23220          60 out  490  409  490     2     1      0  2.6e-13  4.9e-16
+----       Current Progress:  40 % - Solving linear system
+ 406       23280          60 out  491  410  491     2     1      0  3.8e-13  5.7e-16
+ 407       23340          60 out  492  411  492     2     1      0  3.3e-13  7.8e-16
+----       Current Progress:  40 % - Constraint handling
+ 408       23400          60 out  493  412  493     2     1      0    2e-13  2.8e-16
+----       Current Progress:  40 % - Assembling matrices
+ 409       23460          60 out  494  413  494     2     1      0    8e-14    5e-16
+----       Current Progress:  40 % - Matrix factorization
+Memory: 899/968 1024/1037
+ 410       23520          60 out  495  414  495     2     1      0  3.8e-13  6.5e-16
+ 411       23580          60 out  496  415  496     2     1      0  2.6e-13  3.7e-16
+ 412       23640          60 out  497  416  497     2     1      0  1.5e-13  3.8e-16
+----       Current Progress:  40 % - Solving linear system
+Memory: 929/968 1021/1037
+ 413       23700          60 out  498  417  498     2     1      0  4.5e-13  3.4e-16
+ 414       23760          60 out  499  418  499     2     1      0  4.7e-14  3.6e-16
+----       Current Progress:  41 % - Assembling matrices
+ 415       23820          60 out  500  419  500     2     1      0  3.8e-14  4.6e-16
+----       Current Progress:  41 % - Constraint handling
+ 416       23880          60 out  501  420  501     2     1      0  3.1e-13    9e-16
+----       Current Progress:  41 % - Matrix factorization
+Memory: 911/968 1024/1037
+ 417       23940          60 out  502  421  502     2     1      0  1.5e-13  2.6e-16
+ 418       24000          60 out  503  422  503     2     1      0  9.5e-13  4.9e-16
+ 419       24060          60 out  504  423  504     2     1      0  4.5e-13  3.4e-16
+ 420       24120          60 out  505  424  505     2     1      0  3.7e-13  2.5e-16
+----       Current Progress:  41 % - Solving linear system
+Memory: 929/968 1021/1037
+ 421       24180          60 out  506  425  506     2     1      0  1.5e-13  6.9e-16
+ 422       24240          60 out  507  426  507     2     1      0  7.8e-14  2.1e-16
+----       Current Progress:  41 % - Constraint handling
+----       Current Progress:  41 % - Matrix factorization
+Memory: 929/968 1024/1037
+ 423       24300          60 out  508  427  508     2     1      0  2.7e-13  4.8e-16
+ 424       24360          60 out  509  428  509     2     1      0  1.7e-13  2.4e-16
+----       Current Progress:  41 % - Assembling matrices
+Memory: 928/968 1021/1037
+ 425       24420          60 out  510  429  510     2     1      0  1.3e-13  2.6e-16
+----       Current Progress:  42 % - Matrix factorization
+Memory: 901/968 1024/1037
+ 426       24480          60 out  511  430  511     2     1      0  2.6e-13  2.4e-16
+----       Current Progress:  42 % - Solving linear system
+Memory: 928/968 1021/1037
+ 427       24540          60 out  512  431  512     2     1      0  1.9e-13  2.2e-16
+ 428       24600          60 out  513  432  513     2     1      0  9.7e-14  2.2e-16
+----       Current Progress:  42 % - Assembling matrices
+Memory: 920/968 1021/1037
+ 429       24660          60 out  514  433  514     2     1      0  1.2e-13  2.6e-16
+----       Current Progress:  42 % - Matrix factorization
+Memory: 907/968 1024/1037
+ 430       24720          60 out  515  434  515     2     1      0    1e-13  2.2e-16
+----       Current Progress:  42 % - Solving linear system
+Memory: 920/968 1021/1037
+ 431       24780          60 out  516  435  516     2     1      0  4.6e-14  2.2e-16
+ 432       24840          60 out  517  436  517     2     1      0  5.3e-14  1.9e-16
+----       Current Progress:  42 % - Matrix factorization
+ 433       24900          60 out  518  437  518     2     1      0  8.8e-14  2.5e-16
+ 434       24960          60 out  519  438  519     2     1      0  9.5e-15  2.5e-16
+ 435       25020          60 out  520  439  520     2     1      0    7e-15  2.5e-16
+----       Current Progress:  42 % - Solving linear system
+Memory: 917/968 1021/1037
+ 436       25080          60 out  521  440  521     2     1      0  7.1e-15    3e-16
+ 437       25140          60 out  522  441  522     2     1      0  3.2e-14  2.6e-16
+----       Current Progress:  43 % - Assembling matrices
+ 438       25200          60 out  523  442  523     2     1      0  1.5e-13    4e-16
+ 439       25260          60 out  524  443  524     2     1      0  2.1e-13  4.1e-16
+----       Current Progress:  43 % - 
+Memory: 913/968 1021/1037
+ 440       25320          60 out  525  444  525     2     1      0  5.8e-13  3.9e-16
+----       Current Progress:  43 % - Assembling matrices
+ 441       25380          60 out  526  445  526     2     1      0  3.3e-13  1.2e-15
+----       Current Progress:  43 % - Constraint handling
+ 442       25440          60 out  527  446  527     2     1      0  4.8e-13  3.2e-16
+----       Current Progress:  43 % - Matrix factorization
+Memory: 881/968 1024/1037
+ 443       25500          60 out  528  447  528     2     1      0  1.3e-13  4.9e-16
+ 444       25560          60 out  529  448  529     2     1      0  3.4e-13    3e-16
+ 445       25620          60 out  530  449  530     2     1      0  1.1e-13  1.4e-15
+----       Current Progress:  43 % - Assembling matrices
+Memory: 910/968 1021/1037
+ 446       25680          60 out  531  450  531     2     1      0  8.5e-14    3e-16
+----       Current Progress:  43 % - Constraint handling
+ 447       25740          60 out  532  451  532     2     1      0  4.7e-13  3.4e-16
+----       Current Progress:  44 % - Matrix factorization
+Memory: 886/968 1024/1037
+ 448       25800          60 out  533  452  533     2     1      0  4.2e-13    2e-16
+----       Current Progress:  44 % - Solving linear system
+Memory: 906/968 1021/1037
+ 449       25860          60 out  534  453  534     2     1      0  4.2e-13  2.7e-16
+ 450       25920          60 out  535  454  535     2     1      0  1.1e-13  2.8e-16
+----       Current Progress:  44 % - Assembling matrices
+ 451       25980          60 out  536  455  536     2     1      0  2.5e-13  2.4e-16
+----       Current Progress:  44 % - Matrix factorization
+Memory: 879/968 1024/1037
+ 452       26040          60 out  537  456  537     2     1      0  7.8e-14  4.9e-16
+ 453       26100          60 out  538  457  538     2     1      0  3.7e-13  2.3e-16
+----       Current Progress:  44 % - Solving linear system
+Memory: 903/968 1021/1037
+ 454       26160          60 out  539  458  539     2     1      0  1.7e-13  3.2e-16
+ 455       26220          60 out  540  459  540     2     1      0  6.9e-14  2.5e-16
+----       Current Progress:  44 % - Assembling matrices
+Memory: 902/968 1021/1037
+ 456       26280          60 out  541  460  541     2     1      0  2.8e-13  4.6e-16
+ 457       26340          60 out  542  461  542     2     1      0  2.4e-14  2.2e-16
+----       Current Progress:  45 % - 
+Memory: 897/968 1021/1037
+ 458       26400          60 out  543  462  543     2     1      0  3.4e-13  2.6e-16
+----       Current Progress:  45 % - Matrix factorization
+Memory: 871/968 1024/1037
+ 459       26460          60 out  544  463  544     2     1      0  1.7e-13  2.1e-16
+ 460       26520          60 out  545  464  545     2     1      0  2.2e-13  8.4e-16
+ 461       26580          60 out  546  465  546     2     1      0  3.3e-13  2.4e-16
+----       Current Progress:  45 % - Solving linear system
+Memory: 897/968 1021/1037
+ 462       26640          60 out  547  466  547     2     1      0  5.2e-13  4.7e-16
+ 463       26700          60 out  548  467  548     2     1      0  2.4e-13  2.3e-16
+----       Current Progress:  45 % - Assembling matrices
+ 464       26760          60 out  549  468  549     2     1      0  2.1e-13  2.6e-16
+ 465       26820          60 out  550  469  550     2     1      0  2.1e-13  2.3e-16
+----       Current Progress:  45 % - Matrix factorization
+Memory: 863/968 980/1037
+ 466       26880          60 out  551  470  551     2     1      0  1.3e-13  7.3e-16
+----       Current Progress:  45 % - Constraint handling
+Memory: 897/968 1021/1037
+ 467       26940          60 out  552  471  552     2     1      0  1.6e-13  2.4e-16
+----       Current Progress:  45 % - Matrix factorization
+ 468       27000          60 out  553  472  553     2     1      0    3e-13    5e-16
+----       Current Progress:  46 % - Matrix factorization
+Memory: 869/968 1024/1037
+ 469       27060          60 out  554  473  554     2     1      0  1.3e-13  2.2e-16
+----       Current Progress:  46 % - Constraint handling
+Memory: 897/968 1021/1037
+ 470       27120          60 out  555  474  555     2     1      0  2.2e-13  2.6e-16
+----       Current Progress:  46 % - Matrix factorization
+Memory: 866/968 1021/1037
+ 471       27180          60 out  556  475  556     2     1      0  3.7e-13  2.2e-16
+ 472       27240          60 out  557  476  557     2     1      0  1.4e-13    3e-16
+----       Current Progress:  46 % - Solving linear system
+Memory: 897/968 1021/1037
+ 473       27300          60 out  558  477  558     2     1      0  1.1e-13  2.2e-16
+ 474       27360          60 out  559  478  559     2     1      0  2.3e-13  3.6e-16
+----       Current Progress:  46 % - Assembling matrices
+Memory: 884/968 1021/1037
+ 475       27420          60 out  560  479  560     2     1      0  1.8e-13  2.2e-16
+ 476       27480          60 out  561  480  561     2     1      0  9.7e-14    4e-16
+----       Current Progress:  46 % - Matrix factorization
+Memory: 853/968 1024/1037
+ 477       27540          60 out  562  481  562     2     1      0  1.7e-13  2.5e-16
+ 478       27600          60 out  563  482  563     2     1      0  2.5e-14  2.1e-16
+----       Current Progress:  46 % - Solving linear system
+Memory: 874/968 1021/1037
+ 479       27660          60 out  564  483  564     2     1      0    3e-13  3.1e-16
+----       Current Progress:  47 % - Solving linear system
+ 480       27720          60 out  565  484  565     2     1      0  1.8e-13  2.6e-16
+ 481       27780          60 out  566  485  566     2     1      0  2.3e-13  7.5e-16
+----       Current Progress:  47 % - 
+ 482       27840          60 out  567  486  567     2     1      0  3.1e-13  2.3e-16
+----       Current Progress:  47 % - Assembling matrices
+ 483       27900          60 out  568  487  568     2     1      0  7.1e-14  3.2e-16
+----       Current Progress:  47 % - Matrix factorization
+Memory: 843/968 1024/1037
+ 484       27960          60 out  569  488  569     2     1      0  7.9e-14  2.4e-16
+----       Current Progress:  47 % - Solving linear system
+Memory: 867/968 1021/1037
+ 485       28020          60 out  570  489  570     2     1      0  1.2e-13  2.2e-16
+ 486       28080          60 out  571  490  571     2     1      0  1.6e-13  2.7e-16
+----       Current Progress:  47 % - 
+ 487       28140          60 out  572  491  572     2     1      0  7.5e-14  2.5e-16
+----       Current Progress:  47 % - Matrix factorization
+Memory: 862/968 1024/1037
+ 488       28200          60 out  573  492  573     2     1      0  9.7e-14  3.7e-16
+----       Current Progress:  47 % - Solving linear system
+Memory: 858/968 1021/1037
+ 489       28260          60 out  574  493  574     2     1      0  2.2e-13  2.3e-16
+ 490       28320          60 out  575  494  575     2     1      0  9.4e-14  2.6e-16
+----       Current Progress:  48 % - Assembling matrices
+ 491       28380          60 out  576  495  576     2     1      0  3.3e-13  2.2e-16
+----       Current Progress:  48 % - Matrix factorization
+Memory: 827/968 1021/1037
+ 492       28440          60 out  577  496  577     2     1      0  9.7e-14  2.3e-16
+ 493       28500          60 out  578  497  578     2     1      0  1.1e-13  2.2e-16
+----       Current Progress:  48 % - Solving linear system
+Memory: 848/968 1021/1037
+ 494       28560          60 out  579  498  579     2     1      0  1.6e-13  2.3e-16
+ 495       28620          60 out  580  499  580     2     1      0  1.1e-13  2.3e-16
+----       Current Progress:  48 % - Assembling matrices
+ 496       28680          60 out  581  500  581     2     1      0  6.3e-14    3e-16
+----       Current Progress:  48 % - Matrix factorization
+Memory: 819/968 1024/1037
+ 497       28740          60 out  582  501  582     2     1      0  1.7e-13    2e-16
+ 498       28800          60 out  583  502  583     2     1      0  1.8e-13  1.9e-16
+ 499       28860          60 out  584  503  584     2     1      0  1.6e-13  2.1e-16
+ 500       28920          60 out  585  504  585     2     1      0  1.7e-13    2e-16
+ 501       28980          60 out  586  505  586     2     1      0  2.4e-13  2.2e-16
+----       Current Progress:  49 % - Matrix factorization
+Memory: 826/968 1023/1037
+ 502       29040          60 out  587  506  587     2     1      0  2.3e-14  2.5e-16
+----       Current Progress:  49 % - Solving linear system
+Memory: 825/968 1020/1037
+ 503       29100          60 out  588  507  588     2     1      0  2.9e-13  2.2e-16
+ 504       29160          60 out  589  508  589     2     1      0  1.5e-13  2.7e-16
+----       Current Progress:  49 % - Constraint handling
+ 505       29220          60 out  590  509  590     2     1      0  9.5e-14  2.3e-16
+----       Current Progress:  49 % - Matrix factorization
+Memory: 799/968 1023/1037
+ 506       29280          60 out  591  510  591     2     1      0  4.1e-14  2.2e-16
+ 507       29340          60 out  592  511  592     2     1      0  5.7e-14  3.8e-16
+ 508       29400          60 out  593  512  593     2     1      0  1.3e-13  3.2e-16
+----       Current Progress:  49 % - 
+Memory: 814/968 1020/1037
+ 509       29460          60 out  594  513  594     2     1      0  2.9e-14  3.7e-16
+----       Current Progress:  49 % - Matrix factorization
+Memory: 783/968 1020/1037
+ 510       29520          60 out  595  514  595     2     1      0    4e-14  2.6e-16
+----       Current Progress:  49 % - Solving linear system
+Memory: 814/968 1020/1037
+ 511       29580          60 out  596  515  596     2     1      0  1.9e-14  3.4e-16
+ 512       29640          60 out  597  516  597     2     1      0  5.6e-14  3.3e-16
+-----      Current Progress:  50 % - Assembling matrices
+Memory: 798/968 1020/1037
+ 513       29700          60 out  598  517  598     2     1      0    7e-14  3.8e-16
+-----      Current Progress:  50 % - Matrix factorization
+Memory: 787/968 1020/1037
+ 514       29760          60 out  599  518  599     2     1      0  9.2e-14  4.5e-16
+ 515       29820          60 out  600  519  600     2     1      0  5.4e-14  2.9e-16
+-----      Current Progress:  50 % - Solving linear system
+Memory: 798/968 1020/1037
+ 516       29880          60 out  601  520  601     2     1      0  1.1e-13  4.4e-16
+ 517       29940          60 out  602  521  602     2     1      0  2.4e-14  2.7e-16
+-----      Current Progress:  50 % - Assembling matrices
+Memory: 786/968 1020/1037
+ 518       30000          60 out  603  522  603     2     1      0  1.2e-13  5.9e-16
+-----      Current Progress:  50 % - 
+ 519       30060          60 out  604  523  604     2     1      0  6.8e-14  2.2e-16
+-----      Current Progress:  50 % - Matrix factorization
+ 520       30120          60 out  605  524  605     2     1      0  4.1e-13  2.5e-16
+ 521       30180          60 out  606  525  606     2     1      0  6.2e-13  2.4e-16
+ 522       30240          60 out  607  526  607     2     1      0  4.8e-13  5.8e-16
+-----      Current Progress:  50 % - Solving linear system
+Memory: 778/968 1020/1037
+ 523       30300          60 out  608  527  608     2     1      0  1.4e-13  2.3e-16
+-----      Current Progress:  51 % - Matrix factorization
+Memory: 753/968 1023/1037
+ 524       30360          60 out  609  528  609     2     1      0  7.8e-13  2.1e-16
+-----      Current Progress:  51 % - 
+Memory: 766/968 1020/1037
+-----      Current Progress:  51 % - Solving linear system
+ 525       30420          60 out  610  529  610     2     1      0  1.9e-13  2.4e-16
+-----      Current Progress:  51 % - Matrix factorization
+Memory: 735/968 1020/1037
+ 526       30480          60 out  611  530  611     2     1      0  1.2e-13  1.9e-16
+-----      Current Progress:  51 % - Assembling matrices
+Memory: 766/968 1020/1037
+-----      Current Progress:  51 % - Matrix factorization
+Memory: 756/968 1023/1037
+ 527       30540          60 out  612  531  612     2     1      0  3.8e-14  2.3e-16
+ 528       30600          60 out  613  532  613     2     1      0  6.8e-14  5.4e-16
+ 529       30660          60 out  614  533  614     2     1      0  3.6e-14  2.1e-16
+-----      Current Progress:  51 % - Solving linear system
+Memory: 757/968 1020/1037
+ 530       30720          60 out  615  534  615     2     1      0  1.9e-13    2e-16
+-----      Current Progress:  51 % - Matrix factorization
+Memory: 746/968 1023/1037
+ 531       30780          60 out  616  535  616     2     1      0  3.1e-14  2.7e-16
+ 532       30840          60 out  617  536  617     2     1      0  5.5e-13    5e-16
+ 533       30900          60 out  618  537  618     2     1      0    1e-13  2.5e-16
+-----      Current Progress:  51 % - Solving linear system
+Memory: 745/968 1020/1037
+ 534       30960          60 out  619  538  619     2     1      0  1.6e-13  3.3e-16
+-----      Current Progress:  52 % - Matrix factorization
+Memory: 730/968 1023/1037
+ 535       31020          60 out  620  539  620     2     1      0  1.3e-13    2e-16
+ 536       31080          60 out  621  540  621     2     1      0  5.5e-13  2.1e-16
+-----      Current Progress:  52 % - 
+Memory: 736/968 1020/1037
+ 537       31140          60 out  622  541  622     2     1      0  1.6e-13  2.6e-16
+-----      Current Progress:  52 % - Assembling matrices
+ 538       31200          60 out  623  542  623     2     1      0  1.2e-13  2.3e-16
+-----      Current Progress:  52 % - Constraint handling
+ 539       31260          60 out  624  543  624     2     1      0  2.7e-13  2.2e-16
+-----      Current Progress:  52 % - Assembling matrices
+Memory: 729/968 1020/1037
+ 540       31320          60 out  625  544  625     2     1      0  2.3e-13  1.9e-16
+-----      Current Progress:  52 % - Matrix factorization
+Memory: 717/968 1023/1037
+ 541       31380          60 out  626  545  626     2     1      0  2.3e-13  2.3e-16
+ 542       31440          60 out  627  546  627     2     1      0  2.6e-13  4.2e-16
+-----      Current Progress:  52 % - 
+Memory: 729/968 1020/1037
+ 543       31500          60 out  628  547  628     2     1      0  3.4e-13  5.2e-16
+-----      Current Progress:  52 % - Constraint handling
+ 544       31560          60 out  629  548  629     2     1      0    2e-13  1.1e-15
+-----      Current Progress:  52 % - Matrix factorization
+Memory: 690/968 979/1037
+ 545       31620          60 out  630  549  630     2     1      0  2.2e-13  2.1e-16
+-----      Current Progress:  53 % - Matrix factorization
+Memory: 693/968 1020/1037
+ 546       31680          60 out  631  550  631     2     1      0  8.1e-14    2e-16
+-----      Current Progress:  53 % - Solving linear system
+Memory: 724/968 1020/1037
+ 547       31740          60 out  632  551  632     2     1      0    3e-13  1.9e-16
+-----      Current Progress:  53 % - Matrix factorization
+Memory: 705/968 995/1038
+-----      Current Progress:  53 % - Solving linear system
+Memory: 734/968 1031/1038
+ 548       31800          60 out  633  552  633     2     1      0  5.4e-13  2.7e-16
+ 549       31860          60 out  634  553  634     2     1      0  8.3e-13    4e-16
+-----      Current Progress:  53 % - Assembling matrices
+Memory: 724/968 1021/1038
+ 550       31920          60 out  635  554  635     2     1      0  5.2e-13  2.6e-16
+-----      Current Progress:  53 % - Matrix factorization
+Memory: 709/968 1024/1038
+ 551       31980          60 out  636  555  636     2     1      0  3.8e-13  2.2e-16
+ 552       32040          60 out  637  556  637     2     1      0  2.5e-13  1.9e-16
+ 553       32100          60 out  638  557  638     2     1      0  1.8e-13  2.5e-16
+-----      Current Progress:  53 % - Assembling matrices
+Memory: 724/968 1021/1038
+ 554       32160          60 out  639  558  639     2     1      0  1.3e-13  4.4e-16
+ 555       32220          60 out  640  559  640     2     1      0  6.1e-13  5.3e-16
+-----      Current Progress:  53 % - Matrix factorization
+Memory: 693/968 1021/1038
+ 556       32280          60 out  641  560  641     2     1      0  2.5e-13  9.9e-16
+-----      Current Progress:  54 % - Matrix factorization
+Memory: 727/968 1024/1038
+ 557       32340          60 out  642  561  642     2     1      0  5.4e-13  1.3e-15
+ 558       32400          60 out  643  562  643     2     1      0  5.9e-14  2.3e-16
+-----      Current Progress:  54 % - Solving linear system
+Memory: 724/968 1021/1038
+ 559       32460          60 out  644  563  644     2     1      0  1.4e-13  2.1e-16
+ 560       32520          60 out  645  564  645     2     1      0  1.6e-13  2.1e-16
+-----      Current Progress:  54 % - 
+ 561       32580          60 out  646  565  646     2     1      0  3.3e-13    3e-16
+-----      Current Progress:  54 % - Assembling matrices
+ 562       32640          60 out  647  566  647     2     1      0  2.7e-13    4e-16
+-----      Current Progress:  54 % - Matrix factorization
+Memory: 693/968 1021/1038
+ 563       32700          60 out  648  567  648     2     1      0    4e-13  2.5e-16
+ 564       32760          60 out  649  568  649     2     1      0  4.2e-13  2.8e-16
+ 565       32820          60 out  650  569  650     2     1      0  9.5e-14  2.1e-16
+ 566       32880          60 out  651  570  651     2     1      0  2.4e-13    2e-16
+-----      Current Progress:  55 % - Solving linear system
+Memory: 724/968 1021/1038
+ 567       32940          60 out  652  571  652     2     1      0  4.8e-13  2.4e-16
+ 568       33000          60 out  653  572  653     2     1      0  8.8e-14  4.8e-16
+-----      Current Progress:  55 % - Constraint handling
+ 569       33060          60 out  654  573  654     2     1      0  9.5e-13    5e-16
+-----      Current Progress:  55 % - 
+ 570       33120          60 out  655  574  655     2     1      0  3.8e-13  1.1e-15
+-----      Current Progress:  55 % - Matrix factorization
+Memory: 693/968 1021/1038
+ 571       33180          60 out  656  575  656     2     1      0  1.1e-12  5.8e-16
+ 572       33240          60 out  657  576  657     2     1      0  7.3e-14  2.3e-16
+ 573       33300          60 out  658  577  658     2     1      0  3.5e-13  8.5e-16
+ 574       33360          60 out  659  578  659     2     1      0  2.8e-13  5.7e-16
+ 575       33420          60 out  660  579  660     2     1      0  2.2e-13  5.9e-16
+ 576       33480          60 out  661  580  661     2     1      0  1.4e-13  5.2e-16
+ 577       33540          60 out  662  581  662     2     1      0  1.6e-13  1.8e-16
+-----      Current Progress:  56 % - Constraint handling
+Memory: 724/968 1021/1038
+ 578       33600          60 out  663  582  663     2     1      0  3.9e-13  2.4e-16
+-----      Current Progress:  56 % - Assembling matrices
+ 579       33660          60 out  664  583  664     2     1      0  2.3e-13  1.7e-16
+-----      Current Progress:  56 % - Solving linear system
+ 580       33720          60 out  665  584  665     2     1      0  1.8e-13  1.9e-16
+-----      Current Progress:  56 % - Matrix factorization
+Memory: 720/968 1024/1038
+ 581       33780          60 out  666  585  666     2     1      0  7.6e-13  1.8e-16
+ 582       33840          60 out  667  586  667     2     1      0  1.9e-13  1.8e-16
+ 583       33900          60 out  668  587  668     2     1      0  1.8e-13  2.1e-16
+ 584       33960          60 out  669  588  669     2     1      0  4.1e-14  1.8e-16
+ 585       34020          60 out  670  589  670     2     1      0  1.6e-13    2e-16
+-----      Current Progress:  56 % - Assembling matrices
+Memory: 724/968 1021/1038
+ 586       34080          60 out  671  590  671     2     1      0  4.1e-13    2e-16
+-----      Current Progress:  56 % - Solving linear system
+ 587       34140          60 out  672  591  672     2     1      0  1.1e-13  1.8e-16
+-----      Current Progress:  56 % - Matrix factorization
+Memory: 706/968 1024/1038
+ 588       34200          60 out  673  592  673     2     1      0  4.2e-13    2e-16
+-----      Current Progress:  57 % - Matrix factorization
+Memory: 690/968 980/1038
+ 589       34260          60 out  674  593  674     2     1      0  1.3e-13  1.4e-16
+-----      Current Progress:  57 % - Constraint handling
+Memory: 679/968 1021/1038
+-----      Current Progress:  57 % - Solving linear system
+ 590       34320          60 out  675  594  675     2     1      0  2.4e-13  1.7e-16
+-----      Current Progress:  57 % - Matrix factorization
+Memory: 657/968 1024/1038
+ 591       34380          60 out  676  595  676     2     1      0  7.5e-14    2e-16
+-----      Current Progress:  57 % - Constraint handling
+Memory: 679/968 1021/1038
+ 592       34440          60 out  677  596  677     2     1      0  8.5e-14  1.6e-16
+-----      Current Progress:  57 % - Assembling matrices
+Memory: 680/968 1021/1038
+ 593       34500          60 out  678  597  678     2     1      0  2.2e-13    2e-16
+-----      Current Progress:  57 % - Matrix factorization
+Memory: 673/968 1024/1038
+ 594       34560          60 out  679  598  679     2     1      0  1.3e-13  1.8e-16
+ 595       34620          60 out  680  599  680     2     1      0  4.5e-14  2.2e-16
+-----      Current Progress:  57 % - Solving linear system
+Memory: 680/968 1021/1038
+ 596       34680          60 out  681  600  681     2     1      0  5.6e-14  1.9e-16
+-----      Current Progress:  57 % - Matrix factorization
+Memory: 669/968 1024/1038
+ 597       34740          60 out  682  601  682     2     1      0  1.8e-13  1.4e-16
+-----      Current Progress:  57 % - Assembling matrices
+Memory: 687/968 1029/1038
+ 598       34800          60 out  683  602  683     2     1      0    2e-13  1.7e-16
+ 599       34860          60 out  684  603  684     2     1      0  1.1e-13  2.1e-16
+-----      Current Progress:  58 % - Assembling matrices
+Memory: 680/968 1021/1038
+-----      Current Progress:  58 % - Matrix factorization
+Memory: 670/968 1024/1038
+ 600       34920          60 out  685  604  685     2     1      0    4e-13  1.7e-16
+-----      Current Progress:  58 % - 
+Memory: 680/968 1021/1038
+ 601       34980          60 out  686  605  686     2     1      0  5.6e-13  1.9e-16
+-----      Current Progress:  58 % - Assembling matrices
+-----      Current Progress:  58 % - Matrix factorization
+Memory: 654/968 1024/1038
+ 602       35040          60 out  687  606  687     2     1      0  4.2e-13    2e-16
+-----      Current Progress:  58 % - Assembling matrices
+Memory: 680/968 1021/1038
+-----      Current Progress:  58 % - Matrix factorization
+Memory: 663/968 1024/1038
+ 603       35100          60 out  688  607  688     2     1      0  2.8e-13  1.8e-16
+-----      Current Progress:  58 % - 
+Memory: 680/968 1021/1038
+-----      Current Progress:  58 % - Solving linear system
+ 604       35160          60 out  689  608  689     2     1      0  1.7e-13  2.1e-16
+-----      Current Progress:  58 % - Matrix factorization
+Memory: 651/968 1024/1038
+ 605       35220          60 out  690  609  690     2     1      0  1.9e-13  2.2e-16
+-----      Current Progress:  58 % - Solving linear system
+Memory: 680/968 1021/1038
+-----      Current Progress:  58 % - Matrix factorization
+Memory: 672/968 1024/1038
+ 606       35280          60 out  691  610  691     2     1      0  3.3e-14  1.8e-16
+-----      Current Progress:  58 % - Solving linear system
+Memory: 636/968 1021/1038
+ 607       35340          60 out  692  611  692     2     1      0  3.1e-13  1.7e-16
+-----      Current Progress:  58 % - Constraint handling
+ 608       35400          60 out  693  612  693     2     1      0  6.8e-14  2.3e-16
+-----      Current Progress:  58 % - Assembling matrices
+ 609       35460          60 out  694  613  694     2     1      0  2.2e-13  1.9e-16
+-----      Current Progress:  58 % - 
+-----      Current Progress:  58 % - Matrix factorization
+Memory: 618/968 1024/1038
+ 610       35520          60 out  695  614  695     2     1      0  4.2e-13  1.9e-16
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 607/968 1024/1038
+ 611       35580          60 out  696  615  696     2     1      0  1.6e-13    2e-16
+ 612       35640          60 out  697  616  697     2     1      0  3.3e-13  1.9e-16
+-----      Current Progress:  59 % - Constraint handling
+Memory: 627/968 1021/1038
+-----      Current Progress:  59 % - Solving linear system
+Memory: 619/968 1021/1038
+ 613       35700          60 out  698  617  698     2     1      0    3e-13  1.7e-16
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 593/968 1024/1038
+ 614       35760          60 out  699  618  699     2     1      0  2.8e-13  2.4e-16
+-----      Current Progress:  59 % - Assembling matrices
+Memory: 619/968 1021/1038
+ 615       35820          60 out  700  619  700     2     1      0  1.7e-13  1.8e-16
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 595/968 1024/1038
+ 616       35880          60 out  701  620  701     2     1      0  4.1e-13  1.7e-16
+-----      Current Progress:  59 % - 
+Memory: 610/968 1021/1038
+ 617       35940          60 out  702  621  702     2     1      0    4e-13  2.3e-16
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 606/968 1024/1038
+-----      Current Progress:  59 % - Solving linear system
+Memory: 603/968 1021/1038
+ 618       36000          60 out  703  622  703     2     1      0  3.6e-13  2.2e-16
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 572/968 1024/1038
+ 619       36060          60 out  704  623  704     2     1      0  3.2e-13  1.8e-16
+-----      Current Progress:  59 % - Assembling matrices
+Memory: 603/968 1021/1038
+ 620       36120          60 out  705  624  705     2     1      0  1.1e-13  1.8e-16
+-----      Current Progress:  59 % - Matrix factorization
+Memory: 594/968 1024/1038
+ 621       36180          60 out  706  625  706     2     1      0  3.8e-14  2.4e-16
+------     Current Progress:  60 % - Matrix factorization
+Memory: 601/968 1024/1038
+ 622       36240          60 out  707  626  707     2     1      0  1.2e-13    2e-16
+ 623       36300          60 out  708  627  708     2     1      0    9e-14  1.8e-16
+------     Current Progress:  60 % - Assembling matrices
+Memory: 598/968 1021/1038
+------     Current Progress:  60 % - Solving linear system
+Memory: 594/968 1021/1038
+ 624       36360          60 out  709  628  709     2     1      0  1.7e-13  2.5e-16
+------     Current Progress:  60 % - Matrix factorization
+Memory: 584/968 1024/1038
+ 625       36420          60 out  710  629  710     2     1      0  1.3e-13    2e-16
+------     Current Progress:  60 % - Solving linear system
+Memory: 594/968 1021/1038
+ 626       36480          60 out  711  630  711     2     1      0    4e-13  2.2e-16
+------     Current Progress:  60 % - 
+Memory: 590/968 1021/1038
+------     Current Progress:  60 % - Matrix factorization
+ 627       36540          60 out  712  631  712     2     1      0  1.3e-13  1.9e-16
+------     Current Progress:  60 % - Assembling matrices
+------     Current Progress:  60 % - Matrix factorization
+Memory: 580/968 1024/1038
+------     Current Progress:  60 % - Solving linear system
+Memory: 586/968 1021/1038
+ 628       36600          60 out  713  632  713     2     1      0  1.9e-13  1.8e-16
+------     Current Progress:  60 % - 
+------     Current Progress:  60 % - Matrix factorization
+Memory: 582/968 1024/1038
+ 629       36660          60 out  714  633  714     2     1      0  3.1e-13  2.2e-16
+------     Current Progress:  60 % - Assembling matrices
+Memory: 586/968 1021/1038
+------     Current Progress:  60 % - Matrix factorization
+Memory: 548/968 1024/1038
+------     Current Progress:  60 % - Solving linear system
+Memory: 577/968 1021/1038
+ 630       36720          60 out  715  634  715     2     1      0  4.2e-13  2.5e-16
+------     Current Progress:  60 % - Assembling matrices
+------     Current Progress:  60 % - Matrix factorization
+Memory: 552/968 1024/1038
+------     Current Progress:  60 % - Solving linear system
+Memory: 570/968 1021/1038
+ 631       36780          60 out  716  635  716     2     1      0  3.5e-13  2.3e-16
+------     Current Progress:  60 % - Matrix factorization
+ 632       36840          60 out  717  636  717     2     1      0  4.6e-14  2.1e-16
+------     Current Progress:  61 % - Assembling matrices
+------     Current Progress:  61 % - Matrix factorization
+Memory: 543/968 1024/1038
+ 633       36900          60 out  718  637  718     2     1      0  4.2e-13  2.5e-16
+------     Current Progress:  61 % - Assembling matrices
+Memory: 563/968 1021/1038
+------     Current Progress:  61 % - Matrix factorization
+Memory: 561/968 1024/1038
+ 634       36960          60 out  719  638  719     2     1      0  5.7e-13  2.2e-16
+------     Current Progress:  61 % - Assembling matrices
+Memory: 563/968 1021/1038
+------     Current Progress:  61 % - Solving linear system
+ 635       37020          60 out  720  639  720     2     1      0    5e-13  2.4e-16
+------     Current Progress:  61 % - Matrix factorization
+ 636       37080          60 out  721  640  721     2     1      0  1.8e-13  2.4e-16
+------     Current Progress:  61 % - Assembling matrices
+------     Current Progress:  61 % - Matrix factorization
+Memory: 536/968 1024/1038
+ 637       37140          60 out  722  641  722     2     1      0  1.3e-13  2.4e-16
+------     Current Progress:  61 % - Assembling matrices
+Memory: 563/968 1021/1038
+------     Current Progress:  61 % - Matrix factorization
+Memory: 543/968 1024/1038
+ 638       37200          60 out  723  642  723     2     1      0    3e-13    2e-16
+------     Current Progress:  61 % - Assembling matrices
+Memory: 563/968 1021/1038
+------     Current Progress:  61 % - Matrix factorization
+Memory: 534/968 1024/1038
+------     Current Progress:  61 % - Solving linear system
+Memory: 563/968 1021/1038
+ 639       37260          60 out  724  643  724     2     1      0  9.8e-14  2.8e-16
+------     Current Progress:  61 % - Matrix factorization
+Memory: 535/968 1024/1038
+ 640       37320          60 out  725  644  725     2     1      0  7.6e-14    2e-15
+------     Current Progress:  61 % - 
+Memory: 563/968 1021/1038
+------     Current Progress:  61 % - Matrix factorization
+Memory: 541/968 1024/1038
+------     Current Progress:  61 % - Solving linear system
+Memory: 563/968 1021/1038
+ 641       37380          60 out  726  645  726     2     1      0  4.2e-13  9.4e-16
+------     Current Progress:  61 % - Assembling matrices
+------     Current Progress:  61 % - Solving linear system
+ 642       37440          60 out  727  646  727     2     1      0  1.3e-13  7.5e-16
+------     Current Progress:  61 % - Matrix factorization
+Memory: 534/968 1024/1038
+ 643       37500          60 out  728  647  728     2     1      0  8.6e-14  3.8e-16
+------     Current Progress:  62 % - Constraint handling
+Memory: 563/968 1021/1038
+ 644       37560          60 out  729  648  729     2     1      0  1.4e-13    4e-16
+------     Current Progress:  62 % - Assembling matrices
+ 645       37620          60 out  730  649  730     2     1      0  8.4e-14  1.6e-16
+------     Current Progress:  62 % - Constraint handling
+ 646       37680          60 out  731  650  731     2     1      0  8.4e-14    2e-16
+------     Current Progress:  62 % - Assembling matrices
+------     Current Progress:  62 % - Solving linear system
+ 647       37740          60 out  732  651  732     2     1      0    2e-13  2.6e-16
+------     Current Progress:  62 % - 
+Memory: 572/968 1031/1038
+ 648       37800          60 out  733  652  733     2     1      0  3.7e-14  1.7e-16
+------     Current Progress:  62 % - Assembling matrices
+Memory: 567/968 1025/1038
+------     Current Progress:  62 % - Solving linear system
+Memory: 563/968 1021/1038
+ 649       37860          60 out  734  653  734     2     1      0  3.5e-14    3e-16
+------     Current Progress:  62 % - Assembling matrices
+ 650       37920          60 out  735  654  735     2     1      0  2.1e-14  1.5e-16
+------     Current Progress:  62 % - Solving linear system
+Memory: 564/968 1021/1038
+ 651       37980          60 out  736  655  736     2     1      0  1.6e-14  1.5e-16
+------     Current Progress:  62 % - Matrix factorization
+Memory: 544/968 1024/1038
+ 652       38040          60 out  737  656  737     2     1      0  3.6e-14  2.1e-16
+------     Current Progress:  62 % - Constraint handling
+Memory: 562/968 1021/1038
+ 653       38100          60 out  738  657  738     2     1      0  1.4e-14  1.4e-16
+------     Current Progress:  62 % - Matrix factorization
+ 654       38160          60 out  739  658  739     2     1      0  4.9e-14  2.2e-16
+------     Current Progress:  63 % - Constraint handling
+------     Current Progress:  63 % - Matrix factorization
+Memory: 542/968 1024/1038
+ 655       38220          60 out  740  659  740     2     1      0    6e-14  2.8e-16
+ 656       38280          60 out  741  660  741     2     1      0    7e-15  1.9e-16
+------     Current Progress:  63 % - Assembling matrices
+Memory: 559/968 1021/1038
+ 657       38340          60 out  742  661  742     2     1      0  5.4e-14  2.9e-16
+ 658       38400          60 out  743  662  743     2     1      0  1.4e-14  1.5e-16
+------     Current Progress:  63 % - 
+Memory: 556/968 1021/1038
+ 659       38460          60 out  744  663  744     2     1      0  3.1e-14  1.8e-16
+------     Current Progress:  63 % - Assembling matrices
+ 660       38520          60 out  745  664  745     2     1      0  7.3e-14  2.4e-16
+------     Current Progress:  63 % - Solving linear system
+ 661       38580          60 out  746  665  746     2     1      0  2.4e-14  1.7e-16
+------     Current Progress:  63 % - Matrix factorization
+Memory: 529/968 1024/1038
+ 662       38640          60 out  747  666  747     2     1      0  1.5e-14  2.9e-16
+------     Current Progress:  63 % - 
+Memory: 550/968 1021/1038
+------     Current Progress:  63 % - Matrix factorization
+Memory: 537/968 1024/1038
+ 663       38700          60 out  748  667  748     2     1      0  3.7e-14  1.5e-16
+------     Current Progress:  63 % - Assembling matrices
+Memory: 550/968 1021/1038
+------     Current Progress:  63 % - Solving linear system
+Memory: 546/968 1021/1038
+ 664       38760          60 out  749  668  749     2     1      0  3.8e-14  1.5e-16
+------     Current Progress:  63 % - Matrix factorization
+Memory: 546/968 1024/1038
+ 665       38820          60 out  750  669  750     2     1      0  1.2e-13  2.3e-16
+------     Current Progress:  64 % - Matrix factorization
+Memory: 517/968 1024/1038
+ 666       38880          60 out  751  670  751     2     1      0  5.5e-14  1.4e-16
+ 667       38940          60 out  752  671  752     2     1      0  4.4e-14  2.2e-16
+ 668       39000          60 out  753  672  753     2     1      0    2e-13    2e-16
+ 669       39060          60 out  754  673  754     2     1      0  4.9e-14  1.5e-16
+ 670       39120          60 out  755  674  755     2     1      0  2.7e-13  2.1e-16
+ 671       39180          60 out  756  675  756     2     1      0  1.3e-14  1.4e-16
+------     Current Progress:  64 % - Assembling matrices
+Memory: 535/968 1021/1038
+------     Current Progress:  64 % - Matrix factorization
+Memory: 526/968 1024/1038
+ 672       39240          60 out  757  676  757     2     1      0  7.3e-14  1.7e-16
+ 673       39300          60 out  758  677  758     2     1      0  5.1e-14  3.3e-16
+------     Current Progress:  64 % - 
+Memory: 531/968 1021/1038
+ 674       39360          60 out  759  678  759     2     1      0  1.2e-14  1.5e-16
+------     Current Progress:  64 % - Matrix factorization
+Memory: 530/968 1024/1038
+ 675       39420          60 out  760  679  760     2     1      0  3.9e-14  2.4e-16
+ 676       39480          60 out  761  680  761     2     1      0  2.5e-14  1.5e-16
+------     Current Progress:  65 % - Matrix factorization
+Memory: 495/968 1021/1038
+ 677       39540          60 out  762  681  762     2     1      0    7e-14  1.9e-16
+------     Current Progress:  65 % - Assembling matrices
+Memory: 526/968 1021/1038
+------     Current Progress:  65 % - Solving linear system
+ 678       39600          60 out  763  682  763     2     1      0  1.6e-13  2.3e-16
+------     Current Progress:  65 % - Matrix factorization
+Memory: 517/968 1024/1038
+ 679       39660          60 out  764  683  764     2     1      0    6e-14  1.6e-16
+ 680       39720          60 out  765  684  765     2     1      0    2e-13  2.8e-16
+------     Current Progress:  65 % - Assembling matrices
+Memory: 524/968 1021/1038
+------     Current Progress:  65 % - Matrix factorization
+Memory: 503/968 1024/1038
+ 681       39780          60 out  766  685  766     2     1      0  2.6e-14  1.7e-16
+------     Current Progress:  65 % - Assembling matrices
+Memory: 524/968 1021/1038
+------     Current Progress:  65 % - Matrix factorization
+Memory: 523/968 1024/1038
+ 682       39840          60 out  767  686  767     2     1      0  6.5e-14  1.6e-16
+ 683       39900          60 out  768  687  768     2     1      0  1.4e-13  2.3e-16
+------     Current Progress:  65 % - Assembling matrices
+Memory: 524/968 1021/1038
+------     Current Progress:  65 % - Matrix factorization
+Memory: 505/968 1024/1038
+------     Current Progress:  65 % - Solving linear system
+Memory: 524/968 1021/1038
+ 684       39960          60 out  769  688  769     2     1      0  3.4e-14  1.9e-16
+------     Current Progress:  65 % - Matrix factorization
+Memory: 511/968 1024/1038
+ 685       40020          60 out  770  689  770     2     1      0    9e-14  2.5e-16
+------     Current Progress:  65 % - Constraint handling
+Memory: 524/968 1021/1038
+ 686       40080          60 out  771  690  771     2     1      0    3e-13  1.6e-16
+------     Current Progress:  66 % - Assembling matrices
+ 687       40140          60 out  772  691  772     2     1      0    7e-14  1.6e-16
+------     Current Progress:  66 % - Matrix factorization
+Memory: 519/968 1024/1038
+ 688       40200          60 out  773  692  773     2     1      0  1.1e-13  1.9e-16
+ 689       40260          60 out  774  693  774     2     1      0  2.8e-14  1.4e-16
+ 690       40320          60 out  775  694  775     2     1      0  4.6e-14  2.1e-16
+------     Current Progress:  66 % - Assembling matrices
+Memory: 524/968 1021/1038
+ 691       40380          60 out  776  695  776     2     1      0  2.1e-14  2.1e-16
+------     Current Progress:  66 % - 
+------     Current Progress:  66 % - Matrix factorization
+Memory: 525/968 1024/1038
+ 692       40440          60 out  777  696  777     2     1      0  2.1e-14  1.9e-16
+ 693       40500          60 out  778  697  778     2     1      0  1.2e-13  2.3e-16
+ 694       40560          60 out  779  698  779     2     1      0  2.5e-14  1.7e-16
+ 695       40620          60 out  780  699  780     2     1      0  2.4e-14    2e-16
+------     Current Progress:  66 % - Assembling matrices
+Memory: 524/968 1021/1038
+------     Current Progress:  66 % - Matrix factorization
+Memory: 511/968 1024/1038
+ 696       40680          60 out  781  700  781     2     1      0  1.9e-13  2.2e-16
+ 697       40740          60 out  782  701  782     2     1      0  5.4e-14  1.6e-16
+------     Current Progress:  67 % - Assembling sparsity pattern
+Memory: 522/968 1021/1038
+------     Current Progress:  67 % - Matrix factorization
+Memory: 503/968 996/1039
+------     Current Progress:  67 % - Solving linear system
+Memory: 522/968 1030/1039
+ 698       40800          60 out  783  702  783     2     1      0  4.2e-14    2e-16
+ 699       40860          60 out  784  703  784     2     1      0  6.2e-14  2.1e-16
+------     Current Progress:  67 % - Matrix factorization
+Memory: 502/968 1023/1039
+ 700       40920          60 out  785  704  785     2     1      0  1.6e-13    2e-16
+ 701       40980          60 out  786  705  786     2     1      0  1.6e-13  2.7e-16
+------     Current Progress:  67 % - Assembling matrices
+Memory: 505/968 1020/1039
+------     Current Progress:  67 % - Matrix factorization
+Memory: 483/968 1023/1039
+ 702       41040          60 out  787  706  787     2     1      0  7.3e-14  1.5e-16
+------     Current Progress:  67 % - 
+Memory: 505/968 1020/1039
+ 703       41100          60 out  788  707  788     2     1      0  1.9e-13  2.1e-16
+------     Current Progress:  67 % - Assembling matrices
+Memory: 498/968 1020/1039
+ 704       41160          60 out  789  708  789     2     1      0  1.3e-13  1.6e-16
+------     Current Progress:  67 % - Matrix factorization
+Memory: 485/968 1023/1039
+ 705       41220          60 out  790  709  790     2     1      0  5.3e-14    2e-16
+ 706       41280          60 out  791  710  791     2     1      0  8.2e-14  2.8e-16
+------     Current Progress:  67 % - Constraint handling
+Memory: 490/968 1020/1039
+ 707       41340          60 out  792  711  792     2     1      0  8.5e-14  1.7e-16
+------     Current Progress:  67 % - 
+ 708       41400          60 out  793  712  793     2     1      0  1.4e-13    2e-16
+------     Current Progress:  68 % - Constraint handling
+ 709       41460          60 out  794  713  794     2     1      0  1.8e-14  1.8e-16
+------     Current Progress:  68 % - Assembling matrices
+------     Current Progress:  68 % - Matrix factorization
+Memory: 481/968 1023/1039
+ 710       41520          60 out  795  714  795     2     1      0  8.4e-14    2e-16
+ 711       41580          60 out  796  715  796     2     1      0  3.2e-13  2.8e-16
+ 712       41640          60 out  797  716  797     2     1      0  8.7e-14  1.6e-16
+------     Current Progress:  68 % - Assembling matrices
+Memory: 481/968 1020/1039
+------     Current Progress:  68 % - Matrix factorization
+Memory: 451/968 1023/1039
+ 713       41700          60 out  798  717  798     2     1      0  9.2e-14  1.9e-16
+ 714       41760          60 out  799  718  799     2     1      0  2.4e-14  1.4e-16
+------     Current Progress:  68 % - Assembling matrices
+Memory: 472/968 1020/1039
+ 715       41820          60 out  800  719  800     2     1      0  1.4e-13    2e-16
+------     Current Progress:  68 % - Solving linear system
+Memory: 465/968 1020/1039
+ 716       41880          60 out  801  720  801     2     1      0  9.7e-14  2.4e-16
+------     Current Progress:  68 % - Matrix factorization
+Memory: 463/968 1023/1039
+ 717       41940          60 out  802  721  802     2     1      0    3e-14  1.7e-16
+ 718       42000          60 out  803  722  803     2     1      0    1e-13  2.1e-16
+ 719       42060          60 out  804  723  804     2     1      0  2.4e-14  1.7e-16
+------     Current Progress:  69 % - Matrix factorization
+Memory: 424/968 1020/1039
+ 720       42120          60 out  805  724  805     2     1      0  1.3e-13    2e-16
+------     Current Progress:  69 % - 
+Memory: 456/968 1020/1039
+ 721       42180          60 out  806  725  806     2     1      0  3.4e-13  1.8e-16
+------     Current Progress:  69 % - Assembling matrices
+------     Current Progress:  69 % - Solving linear system
+Memory: 456/968 1023/1039
+ 722       42240          60 out  807  726  807     2     1      0  1.7e-13  1.7e-16
+------     Current Progress:  69 % - Matrix factorization
+Memory: 416/968 1020/1039
+ 723       42300          60 out  808  727  808     2     1      0  1.9e-13  1.8e-16
+------     Current Progress:  69 % - 
+Memory: 447/968 1020/1039
+ 724       42360          60 out  809  728  809     2     1      0  3.2e-14    2e-16
+------     Current Progress:  69 % - Assembling matrices
+------     Current Progress:  69 % - Solving linear system
+ 725       42420          60 out  810  729  810     2     1      0  2.4e-13  1.9e-16
+------     Current Progress:  69 % - Matrix factorization
+Memory: 424/968 1023/1039
+ 726       42480          60 out  811  730  811     2     1      0  9.5e-14  1.7e-16
+ 727       42540          60 out  812  731  812     2     1      0    9e-14  1.6e-16
+------     Current Progress:  69 % - Assembling matrices
+Memory: 438/968 1020/1039
+ 728       42600          60 out  813  732  813     2     1      0  2.7e-13  1.7e-16
+------     Current Progress:  69 % - Matrix factorization
+Memory: 432/968 1023/1039
+ 729       42660          60 out  814  733  814     2     1      0  1.1e-14  1.5e-16
+ 730       42720          60 out  815  734  815     2     1      0  1.6e-13  2.3e-16
+-------    Current Progress:  70 % - Matrix factorization
+Memory: 417/968 1023/1039
+ 731       42780          60 out  816  735  816     2     1      0  1.2e-13  1.5e-16
+ 732       42840          60 out  817  736  817     2     1      0  4.9e-14  1.7e-16
+-------    Current Progress:  70 % - Assembling matrices
+Memory: 421/968 1020/1039
+-------    Current Progress:  70 % - Solving linear system
+ 733       42900          60 out  818  737  818     2     1      0    2e-13    3e-16
+-------    Current Progress:  70 % - 
+-------    Current Progress:  70 % - Matrix factorization
+Memory: 392/968 1020/1039
+ 734       42960          60 out  819  738  819     2     1      0  1.3e-13  1.7e-16
+-------    Current Progress:  70 % - Solving linear system
+Memory: 416/968 1020/1039
+ 735       43020          60 out  820  739  820     2     1      0  4.7e-14  2.1e-16
+-------    Current Progress:  70 % - Matrix factorization
+Memory: 391/968 1023/1039
+-------    Current Progress:  70 % - Solving linear system
+Memory: 409/968 1020/1039
+ 736       43080          60 out  821  740  821     2     1      0  6.9e-14  1.6e-16
+-------    Current Progress:  70 % - Matrix factorization
+Memory: 384/968 1023/1039
+ 737       43140          60 out  822  741  822     2     1      0  9.4e-14  1.6e-16
+-------    Current Progress:  70 % - Constraint handling
+Memory: 409/968 1020/1039
+ 738       43200          60 out  823  742  823     2     1      0  1.6e-13    2e-16
+-------    Current Progress:  70 % - Assembling matrices
+Memory: 401/968 1020/1039
+-------    Current Progress:  70 % - Matrix factorization
+Memory: 385/968 1023/1039
+ 739       43260          60 out  824  743  824     2     1      0  1.3e-13  1.6e-16
+ 740       43320          60 out  825  744  825     2     1      0  2.4e-14  1.9e-16
+ 741       43380          60 out  826  745  826     2     1      0  4.1e-14  1.9e-16
+-------    Current Progress:  71 % - Constraint handling
+Memory: 395/968 1020/1039
+-------    Current Progress:  71 % - Solving linear system
+ 742       43440          60 out  827  746  827     2     1      0    7e-14  1.9e-16
+-------    Current Progress:  71 % - Matrix factorization
+Memory: 390/968 1023/1039
+ 743       43500          60 out  828  747  828     2     1      0  2.2e-13  1.5e-16
+-------    Current Progress:  71 % - Solving linear system
+Memory: 387/968 1020/1039
+ 744       43560          60 out  829  748  829     2     1      0  1.6e-13  1.8e-16
+-------    Current Progress:  71 % - Matrix factorization
+Memory: 359/968 1023/1039
+ 745       43620          60 out  830  749  830     2     1      0    3e-13  2.9e-16
+-------    Current Progress:  71 % - Assembling matrices
+Memory: 387/968 1020/1039
+ 746       43680          60 out  831  750  831     2     1      0  6.5e-14  1.6e-16
+-------    Current Progress:  71 % - Solving linear system
+Memory: 385/968 1020/1039
+ 747       43740          60 out  832  751  832     2     1      0  3.5e-13  1.9e-16
+-------    Current Progress:  71 % - Assembling sparsity pattern
+Memory: 389/968 1028/1039
+-------    Current Progress:  71 % - Matrix factorization
+Memory: 378/968 1027/1039
+ 748       43800          60 out  833  752  833     2     1      0  5.9e-14  1.8e-16
+ 749       43860          60 out  834  753  834     2     1      0    1e-13  1.7e-16
+-------    Current Progress:  71 % - 
+Memory: 384/968 1020/1039
+ 750       43920          60 out  835  754  835     2     1      0  1.7e-13  1.6e-16
+-------    Current Progress:  71 % - Assembling matrices
+-------    Current Progress:  71 % - Solving linear system
+ 751       43980          60 out  836  755  836     2     1      0  1.3e-13  1.8e-16
+-------    Current Progress:  71 % - Matrix factorization
+Memory: 358/968 1023/1039
+ 752       44040          60 out  837  756  837     2     1      0  1.3e-13  2.3e-16
+-------    Current Progress:  72 % - 
+Memory: 384/968 1020/1039
+-------    Current Progress:  72 % - Solving linear system
+ 753       44100          60 out  838  757  838     2     1      0  5.4e-14  1.4e-16
+-------    Current Progress:  72 % - Matrix factorization
+Memory: 387/968 1023/1039
+ 754       44160          60 out  839  758  839     2     1      0  7.2e-14  1.9e-16
+ 755       44220          60 out  840  759  840     2     1      0  6.4e-14  1.6e-16
+-------    Current Progress:  72 % - 
+Memory: 384/968 1020/1039
+-------    Current Progress:  72 % - Solving linear system
+ 756       44280          60 out  841  760  841     2     1      0  1.6e-14  1.6e-16
+-------    Current Progress:  72 % - Matrix factorization
+Memory: 353/968 1023/1039
+-------    Current Progress:  72 % - Solving linear system
+Memory: 384/968 1020/1039
+ 757       44340          60 out  842  761  842     2     1      0  1.5e-13  2.2e-16
+-------    Current Progress:  72 % - Matrix factorization
+Memory: 361/968 1023/1039
+ 758       44400          60 out  843  762  843     2     1      0  1.7e-13  2.2e-16
+ 759       44460          60 out  844  763  844     2     1      0  3.8e-13  3.6e-16
+ 760       44520          60 out  845  764  845     2     1      0  4.6e-14  1.9e-16
+-------    Current Progress:  72 % - Solving linear system
+Memory: 384/968 1020/1039
+ 761       44580          60 out  846  765  846     2     1      0  6.1e-14    2e-16
+-------    Current Progress:  72 % - Matrix factorization
+Memory: 370/968 1023/1039
+ 762       44640          60 out  847  766  847     2     1      0    1e-13  1.6e-16
+-------    Current Progress:  72 % - 
+Memory: 384/968 1020/1039
+-------    Current Progress:  72 % - Assembling matrices
+ 763       44669      28.598      851  768  851     2     2      0  9.6e-14  4.9e-16
+-------    Current Progress:  73 % - Solving linear system
+ 764       44684      15.701      853  769  853     2     2      0  5.5e-15  3.7e-16
+-------    Current Progress:  73 % - Matrix factorization
+Memory: 381/968 1023/1039
+ 765       44700      15.701 out  855  770  855     2     2      0  4.5e-14  1.1e-15
+ 766       44716      15.701      857  771  857     2     2      0    8e-14  5.6e-16
+ 767       44738      22.149      859  772  859     2     2      0    6e-14  8.1e-16
+ 768       44760      22.149 out  861  773  861     2     2      0    2e-13  1.1e-15
+-------    Current Progress:  73 % - Assembling matrices
+Memory: 385/968 1020/1039
+ 769       44790          30      863  774  863     2     2      0  8.7e-14  1.3e-15
+-------    Current Progress:  73 % - Solving linear system
+ 770       44820          30 out  865  775  865     2     2      0  6.5e-14  1.4e-15
+-------    Current Progress:  73 % - Assembling matrices
+-------    Current Progress:  73 % - Solving linear system
+ 771       44880          60 out  867  776  867     2     2      0    3e-13  2.6e-15
+ 772       44940          60 out  869  777  869     2     2      0  2.1e-13  2.5e-15
+-------    Current Progress:  73 % - Matrix factorization
+Memory: 376/968 1023/1039
+ 773       45000          60 out  871  778  871     2     2      0  2.5e-13  2.6e-15
+ 774       45060          60 out  873  779  873     2     2      0  1.7e-13  2.5e-15
+-------    Current Progress:  73 % - 
+Memory: 385/968 1020/1039
+ 775       45120          60 out  875  780  875     2     2      0  7.8e-13  2.7e-15
+-------    Current Progress:  73 % - Assembling matrices
+ 776       45180          60 out  877  781  877     2     2      0  5.7e-13  2.3e-15
+ 777       45240          60 out  879  782  879     2     2      0  3.9e-13  3.1e-15
+ 778       45300          60 out  881  783  881     2     2      0  2.1e-13  2.3e-15
+-------    Current Progress:  73 % - Solving linear system
+ 779       45360          60 out  883  784  883     2     2      0    8e-13  2.7e-15
+-------    Current Progress:  74 % - Matrix factorization
+Memory: 354/968 1020/1039
+-------    Current Progress:  74 % - Assembling matrices
+Memory: 385/968 1020/1039
+ 780       45420          60 out  885  785  885     2     2      0  2.8e-13  2.7e-15
+-------    Current Progress:  74 % - Constraint handling
+-------    Current Progress:  74 % - Solving linear system
+ 781       45480          60 out  887  786  887     2     2      0  7.7e-13  1.8e-15
+-------    Current Progress:  74 % - Matrix factorization
+Memory: 366/968 1023/1039
+ 782       45540          60 out  889  787  889     2     2      0  4.6e-13    3e-15
+-------    Current Progress:  74 % - Assembling matrices
+Memory: 385/968 1020/1039
+-------    Current Progress:  74 % - Solving linear system
+ 783       45600          60 out  891  788  891     2     2      0  1.5e-12  1.2e-15
+-------    Current Progress:  74 % - Matrix factorization
+Memory: 383/968 1023/1039
+ 784       45660          60 out  893  789  893     2     2      0  6.5e-13    3e-15
+-------    Current Progress:  74 % - Solving linear system
+Memory: 385/968 1020/1039
+ 785       45720          60 out  895  790  895     2     2      0  2.5e-13  7.9e-16
+-------    Current Progress:  74 % - Matrix factorization
+Memory: 378/968 1023/1039
+ 786       45780          60 out  896  791  896     2     2      0  3.8e-13  2.9e-15
+ 787       45840          60 out  898  792  898     2     2      0  7.3e-13  9.7e-16
+ 788       45900          60 out  899  793  899     2     2      0  9.2e-13  2.7e-15
+ 789       45960          60 out  900  794  900     2     2      0  5.7e-13  1.2e-15
+ 790       46020          60 out  901  795  901     2     2      0  4.7e-13  1.2e-15
+-------    Current Progress:  75 % - 
+Memory: 385/968 1020/1039
+ 791       46080          60 out  902  796  902     2     2      0  8.2e-13  1.5e-15
+-------    Current Progress:  75 % - Assembling matrices
+ 792       46140          60 out  903  797  903     2     2      0  4.1e-13    8e-16
+-------    Current Progress:  75 % - Matrix factorization
+Memory: 351/968 980/1039
+ 793       46200          60 out  904  798  904     2     2      0  4.4e-13  2.1e-15
+ 794       46260          60 out  905  799  905     2     2      0  3.3e-13  5.6e-16
+ 795       46320          60 out  906  800  906     2     2      0  3.9e-13  1.3e-15
+-------    Current Progress:  75 % - 
+Memory: 385/968 1020/1039
+ 796       46380          60 out  907  801  907     2     2      0  2.6e-13  4.2e-16
+-------    Current Progress:  75 % - Assembling sparsity pattern
+-------    Current Progress:  75 % - Matrix factorization
+Memory: 364/968 993/1039
+ 797       46440          60 out  908  802  908     2     2      0  3.1e-13  1.2e-15
+-------    Current Progress:  75 % - Assembling matrices
+Memory: 391/968 1026/1039
+ 798       46500          60 out  909  803  909     2     2      0  1.8e-13  4.3e-16
+ 799       46560          60 out  910  804  910     2     2      0  4.9e-13  1.1e-15
+-------    Current Progress:  75 % - Solving linear system
+Memory: 385/968 1020/1039
+ 800       46620          60 out  911  805  911     2     2      0  1.7e-13    5e-16
+-------    Current Progress:  76 % - Matrix factorization
+Memory: 370/968 1023/1039
+ 801       46680          60 out  912  806  912     2     2      0  3.8e-13  7.3e-16
+ 802       46740          60 out  913  807  913     2     2      0  1.9e-13  6.4e-16
+ 803       46800          60 out  914  808  914     2     2      0  1.7e-13  5.8e-16
+-------    Current Progress:  76 % - Assembling matrices
+Memory: 385/968 1020/1039
+-------    Current Progress:  76 % - Matrix factorization
+Memory: 383/968 1023/1039
+ 804       46860          60 out  915  809  915     2     2      0  2.4e-13  8.4e-16
+ 805       46920          60 out  916  810  916     2     2      0  3.3e-13  4.7e-16
+-------    Current Progress:  76 % - 
+Memory: 385/968 1020/1039
+-------    Current Progress:  76 % - Solving linear system
+ 806       46980          60 out  917  811  917     2     2      0  6.8e-13  1.1e-15
+-------    Current Progress:  76 % - Matrix factorization
+Memory: 379/968 1023/1039
+ 807       47040          60 out  918  812  918     2     2      0  1.4e-13  3.9e-16
+ 808       47100          60 out  919  813  919     2     2      0  3.2e-13    1e-15
+ 809       47160          60 out  920  814  920     2     2      0  3.2e-13  3.5e-16
+ 810       47220          60 out  921  815  921     2     2      0  2.4e-13  9.4e-16
+-------    Current Progress:  76 % - 
+Memory: 385/968 1020/1039
+-------    Current Progress:  76 % - Matrix factorization
+Memory: 382/968 1023/1039
+ 811       47280          60 out  922  816  922     2     2      0  6.8e-14  3.2e-16
+-------    Current Progress:  77 % - Assembling matrices
+Memory: 385/968 1020/1039
+-------    Current Progress:  77 % - Matrix factorization
+Memory: 374/968 1023/1039
+ 812       47340          60 out  923  817  923     2     2      0  7.8e-13  7.4e-16
+ 813       47400          60 out  924  818  924     2     2      0  3.9e-13    3e-16
+ 814       47460          60 out  925  819  925     2     2      0    3e-13    7e-16
+ 815       47520          60 out  926  820  926     2     2      0  4.7e-13  2.8e-16
+ 816       47580          60 out  927  821  927     2     2      0  6.3e-13  6.5e-16
+ 817       47640          60 out  928  822  928     2     2      0  6.7e-13  2.6e-16
+ 818       47700          60 out  929  823  929     2     2      0  5.7e-14  6.7e-16
+ 819       47760          60 out  930  824  930     2     2      0  1.3e-13  2.7e-16
+ 820       47820          60 out  931  825  931     2     2      0  5.8e-13  7.2e-16
+ 821       47880          60 out  932  826  932     2     2      0  2.9e-13  3.1e-16
+ 822       47940          60 out  933  827  933     2     2      0  3.3e-13  6.2e-16
+-------    Current Progress:  78 % - Matrix factorization
+Memory: 355/968 1023/1039
+ 823       48000          60 out  934  828  934     2     2      0  6.6e-13  2.9e-16
+ 824       48060          60 out  935  829  935     2     2      0  3.3e-13  4.9e-16
+ 825       48120          60 out  936  830  936     2     2      0  5.1e-14    3e-16
+ 826       48180          60 out  937  831  937     2     2      0  1.2e-13  3.3e-16
+ 827       48240          60 out  938  832  938     2     2      0  3.6e-13  3.2e-16
+-------    Current Progress:  78 % - Assembling matrices
+Memory: 385/968 1020/1039
+ 828       48300          60 out  939  833  939     2     2      0  1.8e-13  2.7e-16
+-------    Current Progress:  78 % - 
+ 829       48360          60 out  940  834  940     2     2      0  1.1e-13  3.8e-16
+-------    Current Progress:  78 % - Assembling matrices
+ 830       48420          60 out  941  835  941     2     2      0  2.6e-13  2.3e-16
+ 831       48480          60 out  942  836  942     2     2      0  3.7e-13  4.4e-16
+ 832       48540          60 out  943  837  943     2     2      0  2.7e-13  2.9e-16
+ 833       48600          60 out  944  838  944     2     2      0  8.1e-14  3.5e-16
+-------    Current Progress:  79 % - 
+ 834       48660          60 out  945  839  945     2     2      0  3.8e-13  2.8e-16
+-------    Current Progress:  79 % - Assembling matrices
+ 835       48720          60 out  946  840  946     2     2      0  4.6e-13  2.3e-16
+ 836       48780          60 out  947  841  947     2     2      0  1.7e-13  3.7e-16
+-------    Current Progress:  79 % - Matrix factorization
+Memory: 357/968 1023/1039
+ 837       48840          60 out  948  842  948     2     2      0  3.7e-13  2.5e-16
+ 838       48900          60 out  949  843  949     2     2      0  2.1e-13  2.6e-16
+-------    Current Progress:  79 % - Assembling matrices
+Memory: 385/968 1020/1039
+ 839       48960          60 out  950  844  950     2     2      0  2.2e-13  3.5e-16
+ 840       49020          60 out  951  845  951     2     2      0  3.9e-13  2.8e-16
+-------    Current Progress:  79 % - 
+-------    Current Progress:  79 % - Solving linear system
+ 841       49080          60 out  952  846  952     2     2      0  1.3e-13  2.5e-16
+-------    Current Progress:  79 % - Matrix factorization
+Memory: 369/968 1023/1039
+ 842       49140          60 out  953  847  953     2     2      0  7.6e-13  3.5e-16
+-------    Current Progress:  79 % - Assembling matrices
+Memory: 385/968 1020/1039
+-------    Current Progress:  79 % - Matrix factorization
+Memory: 370/968 1023/1039
+ 843       49200          60 out  954  848  954     2     2      0  7.4e-13  2.7e-16
+-------    Current Progress:  79 % - 
+Memory: 385/968 1020/1039
+ 844       49260          60 out  955  849  955     2     2      0  2.1e-13  2.4e-16
+--------   Current Progress:  80 % - Assembling matrices
+--------   Current Progress:  80 % - Matrix factorization
+Memory: 354/968 1020/1039
+ 845       49320          60 out  956  850  956     2     2      0  5.9e-13  2.7e-16
+--------   Current Progress:  80 % - Assembling matrices
+Memory: 385/968 1020/1039
+--------   Current Progress:  80 % - Matrix factorization
+Memory: 370/968 1023/1039
+ 846       49380          60 out  957  851  957     2     2      0  5.7e-13    3e-16
+--------   Current Progress:  80 % - Solving linear system
+Memory: 393/968 1029/1039
+ 847       49440          60 out  958  852  958     2     2      0  4.1e-13    3e-16
+ 848       49500          60 out  959  853  959     2     2      0  2.8e-13  2.3e-16
+--------   Current Progress:  80 % - 
+Memory: 391/968 1026/1039
+ 849       49560          60 out  960  854  960     2     2      0  2.1e-13  2.5e-16
+--------   Current Progress:  80 % - Constraint handling
+ 850       49620          60 out  961  855  961     2     2      0  4.8e-13  2.6e-16
+--------   Current Progress:  80 % - Matrix factorization
+Memory: 357/968 985/1039
+ 851       49680          60 out  962  856  962     2     2      0  2.2e-13  2.9e-16
+ 852       49740          60 out  963  857  963     2     2      0  2.2e-13  2.8e-16
+ 853       49800          60 out  964  858  964     2     2      0  2.2e-13  3.6e-16
+ 854       49860          60 out  965  859  965     2     2      0  2.3e-13  5.3e-16
+ 855       49920          60 out  966  860  966     2     2      0  7.7e-14  1.1e-15
+--------   Current Progress:  81 % - Matrix factorization
+Memory: 379/968 1029/1039
+ 856       49980          60 out  967  861  967     2     2      0  9.9e-14  7.7e-16
+ 857       50040          60 out  968  862  968     2     2      0    3e-13  9.6e-16
+--------   Current Progress:  81 % - Assembling matrices
+Memory: 391/968 1026/1039
+--------   Current Progress:  81 % - Solving linear system
+ 858       50100          60 out  969  863  969     2     2      0  3.2e-13    4e-16
+ 859       50160          60 out  970  864  970     2     2      0  4.8e-13    4e-16
+--------   Current Progress:  81 % - Matrix factorization
+Memory: 381/968 1029/1039
+ 860       50220          60 out  971  865  971     2     2      0  3.4e-13  5.7e-16
+ 861       50280          60 out  972  866  972     2     2      0    1e-13  1.5e-15
+--------   Current Progress:  81 % - Constraint handling
+Memory: 391/968 1026/1039
+ 862       50340          60 out  973  867  973     2     2      0    2e-13  1.7e-15
+--------   Current Progress:  81 % - Assembling matrices
+ 863       50400          60 out  974  868  974     2     2      0  2.6e-13  2.5e-15
+ 864       50460          60 out  975  869  975     2     2      0    2e-13  2.7e-15
+--------   Current Progress:  81 % - 
+ 865       50520          60 out  976  870  976     2     2      0  2.3e-13  2.9e-15
+--------   Current Progress:  81 % - Assembling matrices
+ 866       50580          60 out  977  871  977     2     2      0  2.2e-13    3e-15
+--------   Current Progress:  82 % - Assembling matrices
+--------   Current Progress:  82 % - Matrix factorization
+Memory: 383/968 1029/1039
+ 867       50640          60 out  978  872  978     2     2      0  4.6e-13    3e-15
+ 868       50700          60 out  979  873  979     2     2      0  2.2e-13  3.8e-16
+--------   Current Progress:  82 % - Assembling matrices
+Memory: 391/968 1026/1039
+--------   Current Progress:  82 % - Solving linear system
+ 869       50760          60 out  980  874  980     2     2      0  1.3e-13  1.1e-15
+--------   Current Progress:  82 % - Matrix factorization
+Memory: 386/968 1029/1039
+ 870       50820          60 out  981  875  981     2     2      0    2e-13  3.3e-16
+ 871       50880          60 out  982  876  982     2     2      0  4.2e-13    8e-16
+ 872       50940          60 out  983  877  983     2     2      0  1.1e-13  1.2e-15
+--------   Current Progress:  82 % - 
+Memory: 391/968 1026/1039
+ 873       51000          60 out  984  878  984     2     2      0  3.2e-13  2.2e-15
+--------   Current Progress:  82 % - Constraint handling
+--------   Current Progress:  82 % - Solving linear system
+ 874       51060          60 out  985  879  985     2     2      0    1e-13  2.3e-15
+--------   Current Progress:  82 % - Matrix factorization
+Memory: 374/968 1029/1039
+ 875       51120          60 out  986  880  986     2     2      0  2.2e-13  2.7e-15
+ 876       51180          60 out  987  881  987     2     2      0  1.2e-13  2.7e-15
+ 877       51240          60 out  988  882  988     2     2      0  2.5e-13  2.7e-15
+--------   Current Progress:  83 % - Assembling matrices
+Memory: 391/968 1026/1039
+--------   Current Progress:  83 % - Solving linear system
+ 878       51300          60 out  989  883  989     2     2      0  1.8e-13  2.8e-15
+--------   Current Progress:  83 % - Matrix factorization
+Memory: 362/968 1029/1039
+ 879       51360          60 out  990  884  990     2     2      0  2.3e-13  2.8e-15
+--------   Current Progress:  83 % - Assembling matrices
+Memory: 391/968 1026/1039
+ 880       51420          60 out  991  885  991     2     2      0  6.6e-14  2.7e-15
+ 881       51480          60 out  992  886  992     2     2      0  6.4e-14  1.1e-15
+--------   Current Progress:  83 % - Constraint handling
+ 882       51540          60 out  993  887  993     2     2      0  5.9e-14  2.5e-16
+--------   Current Progress:  83 % - Assembling matrices
+ 883       51600          60 out  994  888  994     2     2      0  8.1e-14  2.6e-16
+ 884       51660          60 out  995  889  995     2     2      0  1.9e-13  3.3e-16
+ 885       51720          60 out  996  890  996     2     2      0  1.4e-13  9.8e-16
+--------   Current Progress:  83 % - Matrix factorization
+Memory: 366/968 1029/1039
+ 886       51780          60 out  997  891  997     2     2      0  2.3e-13  9.5e-16
+ 887       51840          60 out  998  892  998     2     2      0  4.3e-13  1.9e-15
+ 888       51900          60 out  999  893  999     2     2      0  1.5e-13    2e-15
+--------   Current Progress:  84 % - Assembling matrices
+Memory: 391/968 1026/1039
+ 889       51960          60 out 1000  894 1000     2     2      0  3.9e-13  2.5e-15
+ 890       52020          60 out 1001  895 1001     2     2      0  2.8e-13  2.1e-15
+--------   Current Progress:  84 % - Matrix factorization
+ 891       52080          60 out 1002  896 1002     2     2      0    6e-14  2.2e-16
+ 892       52140          60 out 1003  897 1003     2     2      0  1.1e-13  2.3e-16
+--------   Current Progress:  84 % - Assembling matrices
+ 893       52200          60 out 1004  898 1004     2     2      0  2.3e-13  2.9e-16
+ 894       52260          60 out 1005  899 1005     2     2      0  2.6e-13  8.7e-16
+ 895       52320          60 out 1006  900 1006     2     2      0  1.8e-13  7.7e-16
+--------   Current Progress:  84 % - Matrix factorization
+Memory: 365/968 1029/1039
+ 896       52380          60 out 1007  901 1007     2     2      0  1.4e-13  1.8e-15
+ 897       52440          60 out 1008  902 1008     2     2      0  1.9e-13  1.7e-15
+ 898       52500          60 out 1009  903 1009     2     2      0  1.4e-13  2.4e-15
+ 899       52560          60 out 1010  904 1010     2     2      0  4.6e-13  2.4e-15
+--------   Current Progress:  85 % - Matrix factorization
+Memory: 366/968 1029/1039
+ 900       52620          60 out 1011  905 1011     2     2      0  3.9e-13  2.5e-15
+--------   Current Progress:  85 % - Assembling matrices
+Memory: 391/968 1026/1039
+ 901       52680          60 out 1012  906 1012     2     2      0  2.8e-13  2.5e-15
+ 902       52740          60 out 1013  907 1013     2     2      0  1.2e-13  2.8e-16
+--------   Current Progress:  85 % - Matrix factorization
+Memory: 357/968 985/1039
+ 903       52800          60 out 1014  908 1014     2     2      0  1.8e-13  3.9e-16
+ 904       52860          60 out 1015  909 1015     2     2      0  1.8e-13  2.3e-16
+ 905       52920          60 out 1016  910 1016     2     2      0  1.2e-13  3.8e-16
+--------   Current Progress:  85 % - Solving linear system
+Memory: 391/968 1026/1039
+ 906       52980          60 out 1017  911 1017     2     2      0  1.3e-13    7e-16
+--------   Current Progress:  85 % - Matrix factorization
+Memory: 371/968 1029/1039
+ 907       53040          60 out 1018  912 1018     2     2      0  1.3e-13  1.2e-15
+ 908       53100          60 out 1019  913 1019     2     2      0  1.5e-13  1.6e-15
+ 909       53160          60 out 1020  914 1020     2     2      0  1.2e-13  2.1e-15
+--------   Current Progress:  86 % - Matrix factorization
+Memory: 374/968 1029/1039
+ 910       53220          60 out 1021  915 1021     2     2      0  9.3e-14  2.6e-16
+ 911       53280          60 out 1022  916 1022     2     2      0  1.3e-13  3.9e-16
+ 912       53340          60 out 1023  917 1023     2     2      0  5.4e-14    2e-16
+ 913       53400          60 out 1024  918 1024     2     2      0  6.3e-14  3.7e-16
+ 914       53460          60 out 1025  919 1025     2     2      0  2.4e-13  6.3e-16
+ 915       53520          60 out 1026  920 1026     2     2      0  1.6e-13  1.1e-15
+ 916       53580          60 out 1027  921 1027     2     2      0  2.3e-13  1.4e-15
+ 917       53640          60 out 1028  922 1028     2     2      0  3.1e-13    2e-15
+--------   Current Progress:  86 % - Constraint handling
+Memory: 391/968 1026/1039
+ 918       53700          60 out 1029  923 1029     2     2      0  2.6e-13  2.2e-15
+--------   Current Progress:  86 % - Assembling matrices
+ 919       53760          60 out 1030  924 1030     2     2      0    8e-14  2.4e-15
+ 920       53820          60 out 1031  925 1031     2     2      0  1.7e-13    6e-16
+--------   Current Progress:  87 % - Matrix factorization
+Memory: 357/968 985/1039
+ 921       53880          60 out 1032  926 1032     2     2      0  9.7e-14  2.4e-16
+ 922       53940          60 out 1033  927 1033     2     2      0  1.4e-13  1.8e-16
+ 923       54000          60 out 1034  928 1034     2     2      0  9.8e-14  2.4e-16
+ 924       54060          60 out 1035  929 1035     2     2      0  2.1e-13  5.8e-16
+ 925       54120          60 out 1036  930 1036     2     2      0  1.1e-13  5.8e-16
+--------   Current Progress:  87 % - Assembling matrices
+Memory: 391/968 1026/1039
+--------   Current Progress:  87 % - Solving linear system
+ 926       54180          60 out 1037  931 1037     2     2      0  1.3e-13  1.3e-15
+--------   Current Progress:  87 % - Matrix factorization
+Memory: 391/968 1029/1039
+ 927       54240          60 out 1038  932 1038     2     2      0  1.5e-13  1.4e-15
+ 928       54300          60 out 1039  933 1039     2     2      0  8.3e-14  2.1e-16
+ 929       54360          60 out 1040  934 1040     2     2      0  8.4e-14  2.1e-16
+ 930       54420          60 out 1041  935 1041     2     2      0    4e-14  2.2e-16
+--------   Current Progress:  87 % - Solving linear system
+Memory: 391/968 1026/1039
+ 931       54480          60 out 1042  936 1042     2     2      0  6.3e-14    7e-16
+--------   Current Progress:  88 % - Matrix factorization
+Memory: 393/968 1029/1039
+ 932       54540          60 out 1043  937 1043     2     2      0  3.1e-13  4.7e-16
+--------   Current Progress:  88 % - Solving linear system
+Memory: 391/968 1026/1039
+ 933       54600          60 out 1044  938 1044     2     2      0  1.1e-13  1.4e-15
+ 934       54660          60 out 1045  939 1045     2     2      0    1e-13  1.2e-15
+ 935       54720          60 out 1046  940 1046     2     2      0  2.6e-13  2.2e-15
+--------   Current Progress:  88 % - Matrix factorization
+Memory: 381/968 1029/1039
+ 936       54780          60 out 1047  941 1047     2     2      0  6.7e-14  2.1e-15
+--------   Current Progress:  88 % - Solving linear system
+Memory: 391/968 1026/1039
+ 937       54840          60 out 1048  942 1048     2     2      0  7.9e-14  2.1e-16
+--------   Current Progress:  88 % - Matrix factorization
+Memory: 370/968 1029/1039
+ 938       54900          60 out 1049  943 1049     2     2      0  1.5e-13  8.6e-16
+--------   Current Progress:  88 % - Assembling matrices
+Memory: 391/968 1026/1039
+--------   Current Progress:  88 % - Solving linear system
+ 939       54960          60 out 1050  944 1050     2     2      0  1.6e-13  2.1e-16
+--------   Current Progress:  88 % - Matrix factorization
+Memory: 370/968 1029/1039
+ 940       55020          60 out 1051  945 1051     2     2      0  2.7e-13    4e-16
+--------   Current Progress:  88 % - Assembling matrices
+Memory: 391/968 1026/1039
+ 941       55080          60 out 1052  946 1052     2     2      0  1.4e-13  4.7e-16
+ 942       55140          60 out 1053  947 1053     2     2      0  1.3e-13  1.1e-15
+--------   Current Progress:  89 % - Assembling matrices
+--------   Current Progress:  89 % - Matrix factorization
+Memory: 393/968 1029/1039
+ 943       55200          60 out 1054  948 1054     2     2      0  1.1e-13  9.3e-16
+ 944       55260          60 out 1055  949 1055     2     2      0  2.4e-14  2.3e-16
+--------   Current Progress:  89 % - Assembling matrices
+Memory: 391/968 1026/1039
+--------   Current Progress:  89 % - Matrix factorization
+Memory: 381/968 1029/1039
+ 945       55320          60 out 1056  950 1056     2     2      0  1.5e-13  1.8e-16
+--------   Current Progress:  89 % - Assembling matrices
+Memory: 391/968 1026/1039
+--------   Current Progress:  89 % - Matrix factorization
+Memory: 362/968 1029/1039
+ 946       55380          60 out 1057  951 1057     2     2      0  1.8e-13  2.3e-16
+--------   Current Progress:  89 % - Constraint handling
+Memory: 395/968 1030/1039
+--------   Current Progress:  89 % - Matrix factorization
+Memory: 363/968 991/1039
+ 947       55440          60 out 1058  952 1058     2     2      0  1.3e-13  4.9e-16
+ 948       55500          60 out 1059  953 1059     2     2      0  1.1e-13    4e-16
+--------   Current Progress:  89 % - 
+Memory: 392/968 1027/1039
+--------   Current Progress:  89 % - Solving linear system
+Memory: 392/968 1030/1039
+ 949       55560          60 out 1060  954 1060     2     2      0  6.8e-14    1e-15
+--------   Current Progress:  89 % - Matrix factorization
+Memory: 375/968 1030/1039
+ 950       55620          60 out 1061  955 1061     2     2      0  1.1e-13    1e-15
+ 951       55680          60 out 1062  956 1062     2     2      0  1.3e-13    2e-15
+--------   Current Progress:  89 % - 
+Memory: 392/968 1027/1039
+ 952       55740          60 out 1063  957 1063     2     2      0  6.5e-14  2.1e-16
+--------   Current Progress:  89 % - Assembling matrices
+--------   Current Progress:  89 % - Solving linear system
+ 953       55800          60 out 1064  958 1064     2     2      0  6.3e-14  2.7e-16
+---------  Current Progress:  90 % - Matrix factorization
+Memory: 368/968 1030/1039
+ 954       55860          60 out 1065  959 1065     2     2      0  1.1e-13  1.7e-16
+ 955       55920          60 out 1066  960 1066     2     2      0  1.9e-13    3e-16
+---------  Current Progress:  90 % - Assembling matrices
+Memory: 392/968 1027/1039
+---------  Current Progress:  90 % - Solving linear system
+Memory: 383/968 1027/1039
+ 956       55980          60 out 1067  961 1067     2     2      0  6.2e-14  4.2e-16
+---------  Current Progress:  90 % - Matrix factorization
+Memory: 349/968 986/1039
+ 957       56040          60 out 1068  962 1068     2     2      0  1.2e-13  6.4e-16
+---------  Current Progress:  90 % - Assembling matrices
+Memory: 383/968 1027/1039
+---------  Current Progress:  90 % - Matrix factorization
+Memory: 368/968 1030/1039
+ 958       56100          60 out 1069  963 1069     2     2      0    2e-13  2.7e-16
+---------  Current Progress:  90 % - Assembling matrices
+Memory: 305/968 1027/1039
+---------  Current Progress:  90 % - Matrix factorization
+Memory: 289/968 1030/1039
+ 959       56160          60 out 1070  964 1070     2     2      0  6.3e-14  2.6e-16
+---------  Current Progress:  90 % - Assembling matrices
+Memory: 305/968 1027/1039
+---------  Current Progress:  90 % - Matrix factorization
+Memory: 301/968 1030/1039
+ 960       56220          60 out 1071  965 1071     2     2      0  5.1e-14  2.1e-16
+---------  Current Progress:  90 % - Constraint handling
+Memory: 272/968 1027/1039
+---------  Current Progress:  90 % - Solving linear system
+ 961       56280          60 out 1072  966 1072     2     2      0  2.8e-13    3e-16
+---------  Current Progress:  90 % - Matrix factorization
+Memory: 244/968 1030/1039
+ 962       56340          60 out 1073  967 1073     2     2      0  2.5e-13    4e-16
+ 963       56400          60 out 1074  968 1074     2     2      0    2e-13  5.6e-16
+---------  Current Progress:  90 % - 
+Memory: 272/968 1027/1039
+---------  Current Progress:  90 % - Matrix factorization
+Memory: 274/968 1030/1039
+ 964       56460          60 out 1075  969 1075     2     2      0  2.2e-13    9e-16
+---------  Current Progress:  91 % - Matrix factorization
+Memory: 249/968 1030/1039
+ 965       56520          60 out 1076  970 1076     2     2      0  2.2e-13  1.3e-15
+ 966       56580          60 out 1077  971 1077     2     2      0  4.6e-13  2.5e-16
+---------  Current Progress:  91 % - 
+Memory: 272/968 1027/1039
+---------  Current Progress:  91 % - Matrix factorization
+Memory: 254/968 1029/1039
+ 967       56640          60 out 1078  972 1078     2     2      0  1.1e-13  2.7e-16
+ 968       56700          60 out 1079  973 1079     2     2      0  1.7e-13  2.1e-16
+---------  Current Progress:  91 % - Assembling matrices
+Memory: 272/968 1027/1039
+ 969       56760          60 out 1080  974 1080     2     2      0  1.6e-13  2.8e-16
+ 970       56820          60 out 1081  975 1081     2     2      0  1.5e-13  3.9e-16
+ 971       56880          60 out 1082  976 1082     2     2      0  4.4e-13  5.3e-16
+ 972       56940          60 out 1083  977 1083     2     2      0  2.4e-13  2.1e-16
+ 973       57000          60 out 1084  978 1084     2     2      0  4.8e-14  3.4e-16
+---------  Current Progress:  91 % - 
+Memory: 269/968 1027/1039
+ 974       57060          60 out 1085  979 1085     2     2      0  1.1e-13  1.8e-16
+---------  Current Progress:  91 % - Assembling matrices
+ 975       57120          60 out 1086  980 1086     2     2      0  3.1e-13  5.2e-16
+---------  Current Progress:  92 % - Assembling matrices
+ 976       57180          60 out 1087  981 1087     2     2      0  1.7e-13  3.5e-16
+---------  Current Progress:  92 % - Solving linear system
+ 977       57240          60 out 1088  982 1088     2     2      0  2.7e-13  1.3e-15
+---------  Current Progress:  92 % - Matrix factorization
+Memory: 260/968 1029/1039
+ 978       57300          60 out 1089  983 1089     2     2      0    1e-13  8.1e-16
+ 979       57360          60 out 1090  984 1090     2     2      0  2.3e-14  2.6e-16
+ 980       57420          60 out 1091  985 1091     2     2      0  6.7e-14  1.9e-16
+---------  Current Progress:  92 % - Assembling matrices
+Memory: 269/968 1027/1039
+ 981       57480          60 out 1092  986 1092     2     2      0  1.2e-13  1.5e-16
+ 982       57540          60 out 1093  987 1093     2     2      0    8e-14  2.4e-16
+---------  Current Progress:  92 % - Solving linear system
+ 983       57600          60 out 1094  988 1094     2     2      0  1.5e-13  3.7e-16
+---------  Current Progress:  92 % - Matrix factorization
+Memory: 252/968 1029/1039
+ 984       57660          60 out 1095  989 1095     2     2      0  2.7e-13  4.1e-16
+ 985       57720          60 out 1096  990 1096     2     2      0  7.3e-14  1.9e-16
+ 986       57780          60 out 1097  991 1097     2     2      0  1.2e-13  1.9e-16
+---------  Current Progress:  93 % - Assembling matrices
+Memory: 269/968 1027/1039
+ 987       57840          60 out 1098  992 1098     2     2      0  2.1e-13  2.1e-16
+---------  Current Progress:  93 % - Matrix factorization
+Memory: 268/968 1029/1039
+ 988       57900          60 out 1099  993 1099     2     2      0  9.5e-14  5.4e-16
+ 989       57960          60 out 1100  994 1100     2     2      0  9.3e-14  3.2e-16
+ 990       58020          60 out 1101  995 1101     2     2      0  5.6e-13  9.9e-16
+---------  Current Progress:  93 % - 
+Memory: 269/968 1027/1039
+---------  Current Progress:  93 % - Solving linear system
+ 991       58080          60 out 1102  996 1102     2     2      0  1.9e-13  7.2e-16
+---------  Current Progress:  93 % - Matrix factorization
+Memory: 261/968 1029/1039
+ 992       58140          60 out 1103  997 1103     2     2      0  8.3e-14  2.1e-16
+ 993       58200          60 out 1104  998 1104     2     2      0  5.1e-14    2e-16
+---------  Current Progress:  93 % - Assembling matrices
+Memory: 269/968 1027/1039
+ 994       58260          60 out 1105  999 1105     2     2      0  1.7e-13    2e-16
+ 995       58320          60 out 1106 1000 1106     2     2      0  3.4e-13  6.1e-16
+---------  Current Progress:  93 % - Constraint handling
+---------  Current Progress:  93 % - Solving linear system
+ 996       58380          60 out 1107 1001 1107     2     2      0  2.6e-13    3e-16
+---------  Current Progress:  93 % - Matrix factorization
+Memory: 265/968 1029/1039
+ 997       58440          60 out 1108 1002 1108     2     2      0  4.8e-14    2e-16
+---------  Current Progress:  94 % - Solving linear system
+Memory: 270/968 1027/1039
+ 998       58500          60 out 1109 1003 1109     2     2      0    7e-14  2.1e-16
+ 999       58560          60 out 1110 1004 1110     2     2      0  1.5e-13  2.1e-16
+1000       58620          60 out 1111 1005 1111     2     2      0  1.4e-13  5.5e-16
+---------  Current Progress:  94 % - Assembling matrices
+1001       58680          60 out 1112 1006 1112     2     2      0  1.6e-13    3e-16
+---------  Current Progress:  94 % - Constraint handling
+---------  Current Progress:  94 % - Matrix factorization
+Memory: 266/968 1029/1039
+1002       58740          60 out 1113 1007 1113     2     2      0  5.6e-14  9.8e-16
+1003       58800          60 out 1114 1008 1114     2     2      0    3e-14  2.2e-16
+1004       58860          60 out 1115 1009 1115     2     2      0  1.2e-14  2.1e-16
+1005       58920          60 out 1116 1010 1116     2     2      0  5.4e-14  1.9e-16
+1006       58980          60 out 1117 1011 1117     2     2      0  2.2e-13  2.5e-16
+1007       59040          60 out 1118 1012 1118     2     2      0  6.2e-14  3.6e-16
+---------  Current Progress:  94 % - Assembling matrices
+Memory: 270/968 1027/1039
+1008       59100          60 out 1119 1013 1119     2     2      0  6.4e-14    2e-16
+---------  Current Progress:  95 % - Matrix factorization
+1009       59160          60 out 1120 1014 1120     2     2      0  4.5e-13  6.3e-16
+1010       59220          60 out 1121 1015 1121     2     2      0  5.2e-14  1.7e-16
+1011       59280          60 out 1122 1016 1122     2     2      0  1.3e-13  3.2e-16
+---------  Current Progress:  95 % - Assembling matrices
+1012       59340          60 out 1123 1017 1123     2     2      0  2.6e-13  3.2e-16
+1013       59400          60 out 1124 1018 1124     2     2      0  4.3e-13  7.5e-16
+1014       59460          60 out 1125 1019 1125     2     2      0  2.2e-13  2.4e-16
+1015       59520          60 out 1126 1020 1126     2     2      0    5e-14  2.3e-16
+1016       59580          60 out 1127 1021 1127     2     2      0  1.1e-13  1.8e-16
+---------  Current Progress:  95 % - Solving linear system
+1017       59640          60 out 1128 1022 1128     2     2      0  1.5e-13  2.3e-16
+1018       59700          60 out 1129 1023 1129     2     2      0  3.8e-14  3.4e-16
+---------  Current Progress:  96 % - 
+1019       59760          60 out 1130 1024 1130     2     2      0  1.2e-13    2e-16
+---------  Current Progress:  96 % - Assembling matrices
+1020       59820          60 out 1131 1025 1131     2     2      0  1.6e-13  1.6e-16
+1021       59880          60 out 1132 1026 1132     2     2      0  7.5e-14  1.9e-16
+---------  Current Progress:  96 % - Matrix factorization
+Memory: 236/968 986/1039
+1022       59940          60 out 1133 1027 1133     2     2      0  4.3e-14  7.2e-16
+1023       60000          60 out 1134 1028 1134     2     2      0  1.6e-13    3e-16
+1024       60060          60 out 1135 1029 1135     2     2      0    4e-13  1.2e-15
+1025       60120          60 out 1136 1030 1136     2     2      0  1.3e-13  2.1e-16
+1026       60180          60 out 1137 1031 1137     2     2      0    3e-13  1.8e-16
+1027       60240          60 out 1138 1032 1138     2     2      0  1.2e-13    2e-16
+1028       60300          60 out 1139 1033 1139     2     2      0  1.2e-13  6.1e-16
+1029       60360          60 out 1140 1034 1140     2     2      0  1.7e-13    2e-16
+---------  Current Progress:  97 % - Solving linear system
+Memory: 270/968 1030/1039
+1030       60420          60 out 1141 1035 1141     2     2      0  2.2e-13  6.1e-16
+---------  Current Progress:  97 % - Matrix factorization
+Memory: 250/968 1029/1039
+1031       60480          60 out 1142 1036 1142     2     2      0  1.9e-13  2.2e-16
+---------  Current Progress:  97 % - 
+Memory: 270/968 1027/1039
+1032       60540          60 out 1143 1037 1143     2     2      0  1.6e-13  3.8e-16
+---------  Current Progress:  97 % - Constraint handling
+Memory: 271/968 1027/1039
+1033       60600          60 out 1144 1038 1144     2     2      0    3e-13  3.1e-16
+---------  Current Progress:  97 % - Assembling matrices
+---------  Current Progress:  97 % - Matrix factorization
+Memory: 259/968 1029/1039
+1034       60660          60 out 1145 1039 1145     2     2      0  1.7e-13  8.4e-16
+1035       60720          60 out 1146 1040 1146     2     2      0    3e-14  2.1e-16
+1036       60780          60 out 1147 1041 1147     2     2      0  2.8e-13  1.8e-16
+---------  Current Progress:  97 % - Assembling matrices
+Memory: 271/968 1027/1039
+---------  Current Progress:  97 % - Matrix factorization
+Memory: 251/968 1029/1039
+1037       60840          60 out 1148 1042 1148     2     2      0  2.3e-13  2.1e-16
+1038       60900          60 out 1149 1043 1149     2     2      0  8.5e-14    4e-16
+---------  Current Progress:  97 % - Assembling matrices
+Memory: 271/968 1027/1039
+1039       60960          60 out 1150 1044 1150     2     2      0  1.4e-13  1.7e-16
+---------  Current Progress:  97 % - Solving linear system
+1040       61020          60 out 1151 1045 1151     2     2      0  1.5e-13  1.9e-16
+---------  Current Progress:  98 % - Solving linear system
+1041       61080          60 out 1152 1046 1152     2     2      0  3.9e-14  2.4e-16
+1042       61140          60 out 1153 1047 1153     2     2      0  3.6e-13    5e-16
+1043       61200          60 out 1154 1048 1154     2     2      0  5.1e-14    3e-16
+1044       61260          60 out 1155 1049 1155     2     2      0  9.2e-14  2.3e-16
+1045       61320          60 out 1156 1050 1156     2     2      0  1.7e-13  5.1e-16
+---------  Current Progress:  98 % - Assembling matrices
+1046       61380          60 out 1157 1051 1157     2     2      0  1.7e-13    2e-16
+---------  Current Progress:  98 % - 
+---------  Current Progress:  98 % - Matrix factorization
+Memory: 248/968 998/1041
+1047       61440          60 out 1158 1052 1158     2     2      0  1.3e-13  3.1e-16
+1048       61500          60 out 1159 1053 1159     2     2      0  3.4e-14  2.2e-16
+1049       61560          60 out 1160 1054 1160     2     2      0  1.8e-13    3e-16
+---------  Current Progress:  98 % - 
+Memory: 270/968 1026/1041
+1050       61620          60 out 1161 1055 1161     2     2      0    2e-13    2e-16
+---------  Current Progress:  98 % - Assembling matrices
+1051       61680          60 out 1162 1056 1162     2     2      0  1.6e-13  4.1e-16
+---------  Current Progress:  99 % - Assembling matrices
+---------  Current Progress:  99 % - Solving linear system
+1052       61740          60 out 1163 1057 1163     2     2      0  1.9e-13  2.9e-16
+---------  Current Progress:  99 % - Matrix factorization
+Memory: 269/968 1029/1041
+1053       61800          60 out 1164 1058 1164     2     2      0  2.2e-13  2.1e-16
+1054       61860          60 out 1165 1059 1165     2     2      0  2.3e-13  4.1e-16
+1055       61920          60 out 1166 1060 1166     2     2      0  2.7e-13  1.8e-16
+1056       61980          60 out 1167 1061 1167     2     2      0    2e-13  3.1e-16
+---------  Current Progress:  99 % - Solving linear system
+Memory: 270/968 1026/1041
+1057       62040          60 out 1168 1062 1168     2     2      0  1.4e-13  1.7e-16
+1058       62100          60 out 1169 1063 1169     2     2      0    6e-14  1.5e-16
+1059       62160          60 out 1170 1064 1170     2     2      0  1.1e-13  2.1e-16
+1060       62220          60 out 1171 1065 1171     2     2      0  8.6e-14  6.5e-16
+1061       62280          60 out 1172 1066 1172     2     2      0  2.7e-13    3e-16
+---------  Current Progress:  99 % - Assembling matrices
+---------  Current Progress:  99 % - Solving linear system
+1062       62340          60 out 1173 1067 1173     2     2      0  1.9e-13    2e-16
+---------- Current Progress: 100 % - Solving linear system
+1063       62400          60 out 1174 1068 1174     2     2      0  1.4e-13  1.8e-16
+---------- Current Progress: 100 % - Matrix factorization
+Memory: 273/968 1029/1041
+1064       62460          60 out 1175 1069 1175     2     2      0  3.6e-13  2.2e-16
+1065       62520          60 out 1176 1070 1176     2     2      0  4.4e-13  2.1e-16
+1066       62580          60 out 1177 1071 1177     2     2      0  2.2e-13  2.4e-16
+1067       62640          60 out 1178 1072 1178     2     2      0  9.2e-14    2e-16
+Time-stepping completed.
+---------- Current Progress: 100 % - 
+Memory: 235/968 982/1041
+Solution time: 322 s. (5 minutes, 22 seconds)
+Physical memory: 968 MB
+Virtual memory: 1041 MB
+Ended at Dec 5, 2026, 8:55:08 AM.
+----- Time-Dependent Solver 1 in Study/Solution 1 (sol1) ---------------------->
+Class run time: 517 s.
+Saving model: PROJECT_ROOT\tmp\comsol_run\JM23_cycle_fine_60s\batch_Furnace.mph
+Save time: 1 s.
+Total time: 518 s.
+---------- Current Progress: 100 % - Done
+Memory: 1246/1257 1492/1509

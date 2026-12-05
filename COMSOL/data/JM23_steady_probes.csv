@@ -1,0 +1,6 @@
+% Model,JM23_steady.mph
+% Version,COMSOL 6.3.0.290
+% Date,"Dec 5 2026, 02:13"
+% Table,Table - 
+% time_s,board_C,panel_C,shell_C,shell_out_Wm2,hot_flux_Wm2,brick_probe_MPa,brick_max_MPa
+0,969.3864744717968,838.2918510662861,61.97999019399555,444.9316832749777,444.9316437049303,0,0

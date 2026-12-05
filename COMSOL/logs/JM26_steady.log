@@ -1,0 +1,87 @@
+*******************************************
+***COMSOL 6.3.0.290 progress output file***
+*******************************************
+Sat Dec 05 02:14:25 BDT 2026
+COMSOL Multiphysics 6.3 (Build: 290) starting in batch mode
+Running: PROJECT_ROOT\tmp\comsol_run\JM26_steady\FurnaceModel.class
+---------- Current Progress: 100 % - Updating selections
+Memory: 445/455 493/504
+           Current Progress:   0 % - Rectangle 1
+Memory: 469/469 561/561
+           Current Progress:   6 % - Rectangle 2
+Memory: 470/470 561/561
+-          Current Progress:  13 % - Rectangle 3
+Memory: 470/470 562/562
+-          Current Progress:  19 % - Rectangle 4
+Memory: 471/471 562/562
+--         Current Progress:  25 % - Rectangle 5
+---        Current Progress:  31 % - Rectangle 6
+---        Current Progress:  38 % - Form Union
+---------  Current Progress:  90 % - Resolving domains and void regions
+Memory: 473/473 562/562
+---------- Current Progress: 100 % - Updating selections
+Number of vertex elements: 14
+Number of boundary elements: 398
+Minimum element quality: 1
+---------- Current Progress: 100 % - Finalizing mesh
+Memory: 678/679 696/700
+           Current Progress:   1 % - Generating equations
+Memory: 692/692 710/710
+           Current Progress:   2 % - Generating equations
+Memory: 699/700 716/719
+           Current Progress:   3 % - Generating equations
+Memory: 696/700 711/719
+<---- Compile Equations: Stationary in Study/Solution 1 (sol1) -----------------
+Started at Dec 5, 2026, 2:15:01 AM.
+Geometry shape function: Quadratic Lagrange
+Running on AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD.
+Using 1 socket with 2 cores in total on DarkSky.
+Available memory: 7.53 GB.
+           Current Progress:   7 % - Compile Equations: Stationary
+Memory: 709/725 721/734
+Time: 3 s.
+Physical memory: 782 MB
+Virtual memory: 807 MB
+Ended at Dec 5, 2026, 2:15:04 AM.
+----- Compile Equations: Stationary in Study/Solution 1 (sol1) ---------------->
+<---- Dependent Variables 1 in Study/Solution 1 (sol1) -------------------------
+Started at Dec 5, 2026, 2:15:04 AM.
+           Current Progress:   7 % - Dependent Variables 1
+Memory: 784/784 805/807
+Solution time: 0 s.
+Physical memory: 784 MB
+Virtual memory: 805 MB
+Ended at Dec 5, 2026, 2:15:04 AM.
+----- Dependent Variables 1 in Study/Solution 1 (sol1) ------------------------>
+<---- Stationary Solver 1 in Study/Solution 1 (sol1) ---------------------------
+Started at Dec 5, 2026, 2:15:04 AM.
+Nonlinear solver
+Number of degrees of freedom solved for: 11466 (plus 1060 internal DOFs).
+Symmetric matrices found.
+Scales for dependent variables:
+Temperature (comp1.T): 3e+02
+Orthonormal null-space function used.
+-          Current Progress:  12 % - Matrix factorization
+Memory: 812/827 830/842
+Iter      SolEst     Damping    Stepsize #Res #Jac #Sol   LinErr   LinRes
+   1           3   0.0100000           3    2    1    2  1.3e-13  2.3e-15
+   2           2   0.1000000         2.2    3    2    4  6.7e-14  2.3e-15
+   3        0.22   1.0000000        0.64    4    3    6    9e-13  2.1e-13
+-------    Current Progress:  76 % - 
+Memory: 834/834 845/848
+Nonsymmetric matrix found.
+   4        0.01   1.0000000        0.09    5    4    8    4e-14    3e-14
+   5     7.9e-05   1.0000000      0.0083    6    5   10    1e-14  1.7e-15
+---------- Current Progress: 100 % - 
+Memory: 848/849 861/864
+Solution time: 12 s.
+Physical memory: 849 MB
+Virtual memory: 864 MB
+Ended at Dec 5, 2026, 2:15:15 AM.
+----- Stationary Solver 1 in Study/Solution 1 (sol1) -------------------------->
+Class run time: 53 s.
+Saving model: PROJECT_ROOT\tmp\comsol_run\JM26_steady\batch_Furnace.mph
+Save time: 0 s.
+Total time: 53 s.
+---------- Current Progress: 100 % - Done
+Memory: 849/877 854/880
