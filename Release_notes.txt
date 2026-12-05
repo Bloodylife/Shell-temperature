@@ -1,0 +1,1 @@
+Local project directory names in solver logs have been replaced with PROJECT_ROOT for distribution. Model settings and numerical exports are preserved.

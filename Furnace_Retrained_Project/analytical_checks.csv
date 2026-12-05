@@ -1,0 +1,9 @@
+check,resolution,reference,computed,error_percent
+"plane strain tensile stress, Pa",uniform coupon,150000.00000000003,150000.00000000454,2.9976021664879227e-12
+"transient slab, C at max-error cell","50 cells, 2.0 s",73.20099735778598,72.93154510472442,0.2694522530615586
+"transient slab, C at max-error cell","100 cells, 1.0 s",71.51466565300328,71.38228027871958,0.13238537428370023
+"transient slab, C at max-error cell","200 cells, 0.5 s",71.7932352023048,71.7276249792849,0.06561022301990249
+steady thermal q_hold,"150 existing B cases, worst absolute error",1357.9371259640193,1357.9371259737627,7.175160435485102e-10
+steady thermal T_shell,"150 existing B cases, worst absolute error",100.58214728088157,100.58214728142502,5.403061285827739e-10
+steady thermal T_board_hot,"150 existing B cases, worst absolute error",1124.0714107331862,1124.0714107222589,9.721225327667414e-10
+steady thermal T_micro_hot,"150 existing B cases, worst absolute error",1020.6457088915207,1020.6457089014514,9.72978074106258e-10

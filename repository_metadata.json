@@ -1,0 +1,38 @@
+{
+  "title": "Computational data and models for shell and internal insulation temperatures in multilayer furnace linings",
+  "version": "1.0",
+  "resource_type": "Dataset",
+  "language": "English",
+  "creators": [
+    {
+      "name": "Md. Shakil Ahamed",
+      "affiliation": "Department of Ceramic & Metallurgical Engineering, Rajshahi University of Engineering and Technology, Rajshahi 6204, Bangladesh"
+    },
+    {
+      "name": "Sharif Manzerul Karim",
+      "affiliation": "Department of Ceramic & Metallurgical Engineering, Rajshahi University of Engineering and Technology, Rajshahi 6204, Bangladesh"
+    },
+    {
+      "name": "Naimur Rahman",
+      "affiliation": "Department of Ceramic & Metallurgical Engineering, Rajshahi University of Engineering and Technology, Rajshahi 6204, Bangladesh"
+    }
+  ],
+  "corresponding_author": "Md. Shakil Ahamed",
+  "contact": "shakil.sujon2023@gmail.com",
+  "description": "Computational study of multilayer muffle-furnace walls under sustained heating and repeated duty. Includes a 114-entry supplier-property register, solver source, grade-specific screening summaries for 4,708,548 evaluated cases, surrogate training and held-out results, COMSOL verification exports, eight-cycle histories and fixed-area stress checks. The published KS-4 castable-heating benchmark is supplied as digitized readings with source coordinates and frozen-model predictions. No physical test of the proposed JM23 or JM26 wall is included. Source code regenerates the modeled cases and figures. The commercial software is required only for rerunning the COMSOL analyses.",
+  "keywords": [
+    "furnace lining",
+    "insulating firebrick",
+    "heat transfer",
+    "thermal cycling",
+    "finite elements",
+    "surrogate modeling"
+  ],
+  "related_manuscript_title": "Shell temperature as a screening criterion for multilayer furnace linings under steady and cyclic heating",
+  "related_source": {
+    "type": "IsDerivedFrom",
+    "identifier": "10.3801/IAFSS.FSS.5-1045",
+    "applies_to": "Digitized KS-4 heating benchmark only."
+  },
+  "rights_note": "Third-party source data retain their original provenance. Select an appropriate license for material the authors have the right to license; no license is granted here for third-party content."
+}

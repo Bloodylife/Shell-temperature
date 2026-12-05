@@ -1,0 +1,13 @@
+grade,property,temperature_C,value,unit,source
+SRIC SK36,thermal conductivity,400,1.6,W/m/K,https://www.tssrefractory.com/wp-content/uploads/2017/08/High-Alumina-Bricks.pdf#page=24
+SRIC SK36,thermal conductivity,600,1.6,W/m/K,https://www.tssrefractory.com/wp-content/uploads/2017/08/High-Alumina-Bricks.pdf#page=24
+SRIC SK36,thermal conductivity,800,1.6,W/m/K,https://www.tssrefractory.com/wp-content/uploads/2017/08/High-Alumina-Bricks.pdf#page=24
+SRIC SK36,thermal conductivity,1000,1.7,W/m/K,https://www.tssrefractory.com/wp-content/uploads/2017/08/High-Alumina-Bricks.pdf#page=24
+Morgan Superwool Plus blanket 128 kg/m3 (2012 Australia sheet),thermal conductivity,200,0.05,W/m/K,https://www.comfortech.co.nz/media/ljbnzyn3/morgan_advanced_materials_superwool_plus_datasheet.pdf#page=2
+Morgan Superwool Plus blanket 128 kg/m3 (2012 Australia sheet),thermal conductivity,400,0.08,W/m/K,https://www.comfortech.co.nz/media/ljbnzyn3/morgan_advanced_materials_superwool_plus_datasheet.pdf#page=2
+Morgan Superwool Plus blanket 128 kg/m3 (2012 Australia sheet),thermal conductivity,600,0.12,W/m/K,https://www.comfortech.co.nz/media/ljbnzyn3/morgan_advanced_materials_superwool_plus_datasheet.pdf#page=2
+Morgan Superwool Plus blanket 128 kg/m3 (2012 Australia sheet),thermal conductivity,800,0.18,W/m/K,https://www.comfortech.co.nz/media/ljbnzyn3/morgan_advanced_materials_superwool_plus_datasheet.pdf#page=2
+Morgan Superwool Plus blanket 128 kg/m3 (2012 Australia sheet),thermal conductivity,1000,0.25,W/m/K,https://www.comfortech.co.nz/media/ljbnzyn3/morgan_advanced_materials_superwool_plus_datasheet.pdf#page=2
+SRIC SK36,density,,2480,kg/m3,https://www.tssrefractory.com/wp-content/uploads/2017/08/High-Alumina-Bricks.pdf#page=24
+Superwool blanket,density,,128,kg/m3,https://www.comfortech.co.nz/media/ljbnzyn3/morgan_advanced_materials_superwool_plus_datasheet.pdf#page=2
+Superwool blanket,continuous use temperature,,1000,degC,https://www.comfortech.co.nz/media/ljbnzyn3/morgan_advanced_materials_superwool_plus_datasheet.pdf#page=2

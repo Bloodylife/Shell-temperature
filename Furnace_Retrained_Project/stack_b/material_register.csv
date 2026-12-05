@@ -1,0 +1,50 @@
+material,property,value,unit,temp_C,basis
+Morgan JM26,k,0.25,W/m/K,400,https://www.morganthermalceramics.com/media/5beap13n/jm-ifb-series_eng.pdf
+Morgan JM26,k,0.27,W/m/K,600,https://www.morganthermalceramics.com/media/5beap13n/jm-ifb-series_eng.pdf
+Morgan JM26,k,0.3,W/m/K,800,https://www.morganthermalceramics.com/media/5beap13n/jm-ifb-series_eng.pdf
+Morgan JM26,k,0.33,W/m/K,1000,https://www.morganthermalceramics.com/media/5beap13n/jm-ifb-series_eng.pdf
+Morgan JM26,k,0.33,W/m/K,1100,https://www.morganthermalceramics.com/media/5beap13n/jm-ifb-series_eng.pdf
+Morgan JM26,cp,1000,J/kg/K,30,engineering assumption
+Morgan JM26,cp,1000,J/kg/K,1200,engineering assumption
+Morgan JM26,rho,800.0,kg/m3,,https://www.morganthermalceramics.com/media/5beap13n/jm-ifb-series_eng.pdf
+Morgan JM26,E,3000000000.0,Pa,,engineering assumption
+Morgan JM26,nu,0.2,1,,engineering assumption
+Morgan JM26,alpha,5e-06,1/K,,engineering assumption
+Morgan JM26,price,1.2,USD/kg,,illustrative proposal scenario
+Morgan JM26,cold flexural MOR,1.5,MPa,room,https://www.morganthermalceramics.com/media/5beap13n/jm-ifb-series_eng.pdf
+Morgan JM26,classification temperature,1430,degC,,https://www.morganthermalceramics.com/media/5beap13n/jm-ifb-series_eng.pdf
+Morgan Superwool Plus Board,k,0.05,W/m/K,200,https://www.morganthermalceramics.com/media/4917/superwool-boards_global_eng.pdf
+Morgan Superwool Plus Board,k,0.08,W/m/K,400,https://www.morganthermalceramics.com/media/4917/superwool-boards_global_eng.pdf
+Morgan Superwool Plus Board,k,0.11,W/m/K,600,https://www.morganthermalceramics.com/media/4917/superwool-boards_global_eng.pdf
+Morgan Superwool Plus Board,k,0.15,W/m/K,800,https://www.morganthermalceramics.com/media/4917/superwool-boards_global_eng.pdf
+Morgan Superwool Plus Board,k,0.19,W/m/K,1000,https://www.morganthermalceramics.com/media/4917/superwool-boards_global_eng.pdf
+Morgan Superwool Plus Board,cp,1000,J/kg/K,30,engineering assumption
+Morgan Superwool Plus Board,cp,1000,J/kg/K,1200,engineering assumption
+Morgan Superwool Plus Board,rho,330.0,kg/m3,,https://www.morganthermalceramics.com/media/4917/superwool-boards_global_eng.pdf
+Morgan Superwool Plus Board,E,100000000.0,Pa,,engineering assumption
+Morgan Superwool Plus Board,nu,0.2,1,,engineering assumption
+Morgan Superwool Plus Board,alpha,5e-06,1/K,,engineering assumption
+Morgan Superwool Plus Board,price,4,USD/kg,,illustrative proposal scenario
+Morgan Superwool Plus Board,continuous use temperature,1000,degC,,https://www.morganthermalceramics.com/media/4917/superwool-boards_global_eng.pdf
+Promat MICROTHERM PANEL-1000R,k,0.023,W/m/K,200,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,k,0.026,W/m/K,400,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,k,0.031,W/m/K,600,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,k,0.039,W/m/K,800,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,cp,920,J/kg/K,200,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,cp,1000,J/kg/K,400,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,cp,1040,J/kg/K,600,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,cp,1080,J/kg/K,800,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,rho,240.0,kg/m3,,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Promat MICROTHERM PANEL-1000R,E,80000000.0,Pa,,engineering assumption
+Promat MICROTHERM PANEL-1000R,nu,0.2,1,,engineering assumption
+Promat MICROTHERM PANEL-1000R,alpha,5e-06,1/K,,engineering assumption
+Promat MICROTHERM PANEL-1000R,price,15,USD/kg,,illustrative proposal scenario
+Promat MICROTHERM PANEL-1000R,classification temperature,1000,degC,,https://media.promat.com/pi508572/original/706237218/microtherm-panel_tds_en.pdf
+Mild steel (generic),k,45.0,W/m/K,30,Proposal assumptions
+Mild steel (generic),k,45.0,W/m/K,1200,Proposal assumptions
+Mild steel (generic),cp,500,J/kg/K,30,engineering assumption
+Mild steel (generic),cp,500,J/kg/K,1200,engineering assumption
+Mild steel (generic),rho,7850.0,kg/m3,,engineering assumption
+Mild steel (generic),E,200000000000.0,Pa,,engineering assumption
+Mild steel (generic),nu,0.3,1,,engineering assumption
+Mild steel (generic),alpha,1.2e-05,1/K,,engineering assumption
